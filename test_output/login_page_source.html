@@ -1,0 +1,2754 @@
+<html lang="es"><head>
+
+  <meta charset="utf-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Muchoauto - Venta, Compra y Renta de Vehículos</title>
+
+  <link rel="shortcut icon" href="./assets/img/FaviconAzul-32px.png">
+
+  <link rel="stylesheet" href="./assets/css/plugins.css">
+
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+    <!-- Script Adsense -->
+
+  <script src="https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202508050101/show_ads_impl_fy2021.js"></script><script async="" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1778250890165048" crossorigin="anonymous" data-checked-head="true"></script>
+
+   <!-- Google tag (gtag.js) -->
+
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-3R6T09V9ND"></script>
+
+<script>
+
+  window.dataLayer = window.dataLayer || [];
+
+  function gtag(){dataLayer.push(arguments);}
+
+  gtag('js', new Date());
+
+
+
+  gtag('config', 'G-3R6T09V9ND');
+
+</script> 
+
+    <style>
+
+      /* Estilo general para la sección de marcas populares */
+
+        .mt-8 {
+
+            margin-top: 2rem;
+
+
+
+        }
+
+
+
+        .max-w-6xl {
+
+            max-width: 72rem;
+
+            margin: 50px;
+
+           
+
+        }
+
+
+
+        .text-2xl {
+
+            font-size: 1.5rem;
+
+        }
+
+
+
+        .font-bold {
+
+            font-weight: bold;
+
+        }
+
+
+
+        .font-montserrat {
+
+            font-family: 'Montserrat', sans-serif;
+
+            color: #112c71;
+
+        }
+
+
+
+        .mb-2 {
+
+            margin-bottom: 0.5rem;
+
+        }
+
+
+
+        .flex {
+
+            display: flex;
+
+        }
+
+
+
+        .justify-between {
+
+            justify-content: space-between;
+
+        }
+
+
+
+        .items-center {
+
+            align-items: center;
+
+        }
+
+
+
+        .text-left {
+
+            text-align: left;
+
+        }
+
+
+
+        .mt-10 {
+
+            margin-top: 2.5rem;
+
+        }
+
+
+
+        .mb-3 {
+
+            margin-bottom: 0.75rem;
+
+        }
+
+
+
+        .inline-flex {
+
+            display: inline-flex;
+
+        }
+
+
+
+        .overflow-x-auto {
+
+            overflow-x: auto;
+
+            white-space: nowrap; /* Evita el salto de línea */
+
+        }
+
+
+
+        .text-center {
+
+            text-align: center;
+
+        }
+
+
+
+        /* Ajuste del tamaño de las imágenes para que todas tengan el mismo tamaño */
+
+        .icon-containe-categroies, .icon-container-toyota {
+
+            width: 100px; /* Tamaño uniforme para todas las imágenes */
+
+            height: 100px;
+
+            object-fit: contain; /* Ajusta la imagen dentro del contenedor sin distorsión */
+
+        }
+
+
+
+        /* Estilos para el contenedor de las marcas */
+
+        .contain-svg-i {
+
+            width: 100px;
+
+            height: 100px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+        }
+
+
+
+        .flex.space-x-4 {
+
+            display: flex;
+
+            gap: 1rem; /* Espacio entre las marcas */
+
+            justify-content: center;
+
+            align-items: center;
+
+        }
+
+
+
+        .text-sm {
+
+            font-size: 0.875rem;
+
+        }
+
+
+
+        /* Añadir estilos para la fuente y el color */
+
+        p {
+
+           color: #1F1F1F;
+
+    font-weight: 500;
+
+    font-family: 'Inter', sans-serif;
+
+    margin-top: 0.5rem;
+
+        }
+
+
+
+        /* Estilos responsivos para asegurar que funcione bien en dispositivos pequeños */
+
+        @media (max-width: 768px) {
+
+            .icon-containe-categroies, .icon-container-toyota, .contain-svg-i {
+
+                width: 70px;
+
+                height: 70px;
+
+            }
+
+        }
+
+.brands-container {
+
+    overflow-x: auto; /* Scroll horizontal */
+
+    white-space: nowrap; /* Evita que las marcas se rompan en múltiples líneas */
+
+    padding-bottom: 1rem;
+
+}
+
+
+
+.brand {
+
+    display: inline-block;
+
+    text-align: center;
+
+    vertical-align: top;
+
+    margin-right: 1rem;
+
+}
+
+
+
+.brand-logo {
+
+    width: 100px; /* Tamaño uniforme de los logos */
+
+    height: auto;
+
+}
+
+
+
+.brand-name {
+
+    margin-top: 0.5rem;
+
+    font-family: 'Inter', sans-serif;
+
+    font-weight: 600;
+
+    color: #1F1F1F;
+
+    font-size: 0.875rem;
+
+}
+
+
+
+.brands-wrapper {
+
+    display: flex;
+
+    flex-wrap: nowrap;
+
+}
+
+
+
+.brands-card {
+
+    max-width: 100%;
+
+}
+
+
+
+
+
+@media (max-width: 768px) {
+
+    .brand-logo {
+
+        width: 80px; /* Ajuste para pantallas pequeñas */
+
+    }
+
+}
+
+
+
+
+
+/* Contenedor general */
+
+.w-full {
+
+    width: 100%;
+
+    max-width: 100%;
+
+    margin: 0 auto;
+
+    padding: 0 1rem;
+
+}
+
+
+
+/* Estilo para el contenedor de categorías */
+
+.line-separator-mobile-vehicle {
+
+    padding-top: 1rem;
+
+    padding-bottom: 1rem;
+
+}
+
+
+
+/* Estilos generales para las imágenes de las categorías */
+
+.icon-containe-categroies-vehicles {
+
+    width: 80px;
+
+    height: 80px;
+
+    object-fit: contain;
+
+}
+
+
+
+/* Alineación de los íconos y textos */
+
+.text-center {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+}
+
+
+
+/* Espaciado entre los elementos */
+
+.flex {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+}
+
+
+
+.space-x-4 > * + * {
+
+    margin-left: 1rem;
+
+}
+
+
+
+/* Estilo para los textos debajo de los íconos */
+
+.text-sm {
+
+    font-size: 0.875rem;
+
+    margin-top: 0.5rem;
+
+    font-weight: 600;
+
+    color: #1F1F1F;
+
+    font-family: 'Inter', sans-serif;
+
+}
+
+
+
+/* Adaptación responsive */
+
+@media (max-width: 768px) {
+
+    .icon-containe-categroies-vehicles {
+
+        width: 60px;
+
+        height: 60px;
+
+    }
+
+
+
+    .text-sm {
+
+        font-size: 0.75rem;
+
+    }
+
+}
+
+
+
+@media (max-width: 480px) {
+
+    .icon-containe-categroies-vehicles {
+
+        width: 50px;
+
+        height: 50px;
+
+    }
+
+
+
+    .text-sm {
+
+        font-size: 0.7rem;
+
+    }
+
+
+
+    .space-x-4 > * + * {
+
+        margin-left: 0.5rem;
+
+    }
+
+}
+
+
+
+/* Contenedor principal que agrupa ambos cards */
+
+.cta-categories-container {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    padding: 20px;
+
+    gap: 20px;
+
+    width: 100%;
+
+    background-color: #112c7117;
+
+}
+
+
+
+.cta-card, .categories-card {
+
+    background-color: white;
+
+    border: 1px solid #DFDFDF;
+
+    border-radius: 8px;
+
+    padding: 20px;
+
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+
+}
+
+
+
+/* Estilos de la carta de llamada a la acción (mantiene el diseño anterior) */
+
+.cta-card {
+
+    width: 100%;
+
+    max-width: 400px;
+
+    text-align: left;
+
+}
+
+
+
+.btn-primary {
+
+    background-color: #112c71;
+
+    color: white;
+
+    padding: 12px 20px;
+
+    border-radius: 50px;
+
+    font-weight: bold;
+
+    width: 100%;
+
+    text-decoration: none;
+
+    text-align: center;
+
+    transition: background-color 0.3s ease;
+
+}
+
+
+
+.btn-primary:hover {
+
+    background-color: #112c71;
+
+}
+
+
+
+/* Estilos del card de categorías */
+
+.categories-card {
+
+    width: 100%;
+
+    max-width: 650px;
+
+}
+
+
+
+.categories-title {
+
+font-size: 22px;
+
+    color: #112c71;
+
+    font-weight: bold;
+
+    margin-bottom: 20px;
+
+}
+
+
+
+/* Slider de categorías */
+
+.categories-slider {
+
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    overflow: hidden;
+
+    width: 100%;
+
+}
+
+
+
+.categories-grid {
+
+    display: flex;
+
+    gap: 20px;
+
+    transition: transform 0.5s ease-in-out;
+
+    width: 100%;
+
+}
+
+
+
+.category-item {
+
+    text-align: center;
+
+    min-width: 100px; /* Controla el tamaño mínimo de cada ítem */
+
+}
+
+
+
+.category-item img {
+
+    width: 60px; /* Tamaño reducido del icono */
+
+    height: auto;
+
+    margin-bottom: 10px;
+
+}
+
+
+
+.category-item p {
+
+ color: #112c71;
+
+    font-weight: 600;
+
+    font-size: 14px;
+
+}
+
+
+
+/* Botones para avanzar y retroceder */
+
+.prev-btn, .next-btn {
+
+    position: absolute;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    background-color: rgba(0, 0, 0, 0.5);
+
+    color: white;
+
+    font-size: 24px;
+
+    padding: 10px;
+
+    border: none;
+
+    cursor: pointer;
+
+    z-index: 10;
+
+}
+
+
+
+.prev-btn {
+
+    left: 0;
+
+}
+
+
+
+.next-btn {
+
+    right: 0;
+
+}
+
+
+
+/* Estilos responsivos */
+
+@media (min-width: 768px) {
+
+    /* Alinea los cards lado a lado y centralizados en pantallas grandes */
+
+    .cta-categories-container {
+
+        flex-direction: row;
+
+        justify-content: center;
+
+    }
+
+
+
+    .cta-card, .categories-card {
+
+        width: 45%; /* Ambos ocupan el 45% del contenedor */
+
+        max-width: none;
+
+    }
+
+}
+
+
+
+@media (min-width: 1024px) {
+
+    /* Distribución de 6 íconos por fila en pantallas grandes */
+
+    .categories-grid {
+
+        grid-template-columns: repeat(6, 1fr);
+
+    }
+
+}
+
+.title {
+
+       line-height: 1.4;
+
+    text-align: center;
+
+    color: #112c71;
+
+    }
+
+
+
+.display-6 {
+
+    color: #112c71;
+
+    }
+
+
+
+.mb-4 {
+
+    margin-bottom: 1rem !important;
+
+    text-align: center;
+
+}
+
+    </style>
+
+<style>:root{--swal2-outline: 0 0 0 3px rgba(100, 150, 200, 0.5);--swal2-container-padding: 0.625em;--swal2-backdrop: rgba(0, 0, 0, 0.4);--swal2-backdrop-transition: background-color 0.1s;--swal2-width: 32em;--swal2-padding: 0 0 1.25em;--swal2-border: none;--swal2-border-radius: 0.3125rem;--swal2-background: white;--swal2-color: #545454;--swal2-show-animation: swal2-show 0.3s;--swal2-hide-animation: swal2-hide 0.15s forwards;--swal2-icon-zoom: 1;--swal2-icon-animations: true;--swal2-title-padding: 0.8em 1em 0;--swal2-html-container-padding: 1em 1.6em 0.3em;--swal2-input-border: 1px solid #d9d9d9;--swal2-input-border-radius: 0.1875em;--swal2-input-box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.06), 0 0 0 3px transparent;--swal2-input-background: transparent;--swal2-input-transition: border-color 0.2s, box-shadow 0.2s;--swal2-input-hover-box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.06), 0 0 0 3px transparent;--swal2-input-focus-border: 1px solid #b4dbed;--swal2-input-focus-box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.06), 0 0 0 3px $swal2-outline-color;--swal2-progress-step-background: #add8e6;--swal2-validation-message-background: #f0f0f0;--swal2-validation-message-color: #666;--swal2-footer-border-color: #eee;--swal2-footer-background: transparent;--swal2-footer-color: inherit;--swal2-timer-progress-bar-background: rgba(0, 0, 0, 0.3);--swal2-close-button-position: initial;--swal2-close-button-inset: auto;--swal2-close-button-font-size: 2.5em;--swal2-close-button-color: #ccc;--swal2-close-button-transition: color 0.2s, box-shadow 0.2s;--swal2-close-button-outline: initial;--swal2-close-button-box-shadow: inset 0 0 0 3px transparent;--swal2-close-button-focus-box-shadow: inset var(--swal2-outline);--swal2-close-button-hover-transform: none;--swal2-actions-justify-content: center;--swal2-actions-width: auto;--swal2-actions-margin: 1.25em auto 0;--swal2-actions-padding: 0;--swal2-actions-border-radius: 0;--swal2-actions-background: transparent;--swal2-action-button-transition: background-color 0.2s, box-shadow 0.2s;--swal2-action-button-hover: black 10%;--swal2-action-button-active: black 10%;--swal2-confirm-button-box-shadow: none;--swal2-confirm-button-border-radius: 0.25em;--swal2-confirm-button-background-color: #7066e0;--swal2-confirm-button-color: #fff;--swal2-deny-button-box-shadow: none;--swal2-deny-button-border-radius: 0.25em;--swal2-deny-button-background-color: #dc3741;--swal2-deny-button-color: #fff;--swal2-cancel-button-box-shadow: none;--swal2-cancel-button-border-radius: 0.25em;--swal2-cancel-button-background-color: #6e7881;--swal2-cancel-button-color: #fff;--swal2-toast-show-animation: swal2-toast-show 0.5s;--swal2-toast-hide-animation: swal2-toast-hide 0.1s forwards;--swal2-toast-border: none;--swal2-toast-box-shadow: 0 0 1px hsl(0deg 0% 0% / 0.075), 0 1px 2px hsl(0deg 0% 0% / 0.075), 1px 2px 4px hsl(0deg 0% 0% / 0.075), 1px 3px 8px hsl(0deg 0% 0% / 0.075), 2px 4px 16px hsl(0deg 0% 0% / 0.075)}[data-swal2-theme=dark]{--swal2-dark-theme-black: #19191a;--swal2-dark-theme-white: #e1e1e1;--swal2-background: var(--swal2-dark-theme-black);--swal2-color: var(--swal2-dark-theme-white);--swal2-footer-border-color: #555;--swal2-input-background: color-mix(in srgb, var(--swal2-dark-theme-black), var(--swal2-dark-theme-white) 10%);--swal2-validation-message-background: color-mix( in srgb, var(--swal2-dark-theme-black), var(--swal2-dark-theme-white) 10% );--swal2-validation-message-color: var(--swal2-dark-theme-white);--swal2-timer-progress-bar-background: rgba(255, 255, 255, 0.7)}@media(prefers-color-scheme: dark){[data-swal2-theme=auto]{--swal2-dark-theme-black: #19191a;--swal2-dark-theme-white: #e1e1e1;--swal2-background: var(--swal2-dark-theme-black);--swal2-color: var(--swal2-dark-theme-white);--swal2-footer-border-color: #555;--swal2-input-background: color-mix(in srgb, var(--swal2-dark-theme-black), var(--swal2-dark-theme-white) 10%);--swal2-validation-message-background: color-mix( in srgb, var(--swal2-dark-theme-black), var(--swal2-dark-theme-white) 10% );--swal2-validation-message-color: var(--swal2-dark-theme-white);--swal2-timer-progress-bar-background: rgba(255, 255, 255, 0.7)}}body.swal2-shown:not(.swal2-no-backdrop,.swal2-toast-shown){overflow:hidden}body.swal2-height-auto{height:auto !important}body.swal2-no-backdrop .swal2-container{background-color:rgba(0,0,0,0) !important;pointer-events:none}body.swal2-no-backdrop .swal2-container .swal2-popup{pointer-events:all}body.swal2-no-backdrop .swal2-container .swal2-modal{box-shadow:0 0 10px var(--swal2-backdrop)}body.swal2-toast-shown .swal2-container{box-sizing:border-box;width:360px;max-width:100%;background-color:rgba(0,0,0,0);pointer-events:none}body.swal2-toast-shown .swal2-container.swal2-top{inset:0 auto auto 50%;transform:translateX(-50%)}body.swal2-toast-shown .swal2-container.swal2-top-end,body.swal2-toast-shown .swal2-container.swal2-top-right{inset:0 0 auto auto}body.swal2-toast-shown .swal2-container.swal2-top-start,body.swal2-toast-shown .swal2-container.swal2-top-left{inset:0 auto auto 0}body.swal2-toast-shown .swal2-container.swal2-center-start,body.swal2-toast-shown .swal2-container.swal2-center-left{inset:50% auto auto 0;transform:translateY(-50%)}body.swal2-toast-shown .swal2-container.swal2-center{inset:50% auto auto 50%;transform:translate(-50%, -50%)}body.swal2-toast-shown .swal2-container.swal2-center-end,body.swal2-toast-shown .swal2-container.swal2-center-right{inset:50% 0 auto auto;transform:translateY(-50%)}body.swal2-toast-shown .swal2-container.swal2-bottom-start,body.swal2-toast-shown .swal2-container.swal2-bottom-left{inset:auto auto 0 0}body.swal2-toast-shown .swal2-container.swal2-bottom{inset:auto auto 0 50%;transform:translateX(-50%)}body.swal2-toast-shown .swal2-container.swal2-bottom-end,body.swal2-toast-shown .swal2-container.swal2-bottom-right{inset:auto 0 0 auto}@media print{body.swal2-shown:not(.swal2-no-backdrop,.swal2-toast-shown){overflow-y:scroll !important}body.swal2-shown:not(.swal2-no-backdrop,.swal2-toast-shown)>[aria-hidden=true]{display:none}body.swal2-shown:not(.swal2-no-backdrop,.swal2-toast-shown) .swal2-container{position:static !important}}div:where(.swal2-container){display:grid;position:fixed;z-index:1060;inset:0;box-sizing:border-box;grid-template-areas:"top-start     top            top-end" "center-start  center         center-end" "bottom-start  bottom-center  bottom-end";grid-template-rows:minmax(min-content, auto) minmax(min-content, auto) minmax(min-content, auto);height:100%;padding:var(--swal2-container-padding);overflow-x:hidden;transition:var(--swal2-backdrop-transition);-webkit-overflow-scrolling:touch}div:where(.swal2-container).swal2-backdrop-show,div:where(.swal2-container).swal2-noanimation{background:var(--swal2-backdrop)}div:where(.swal2-container).swal2-backdrop-hide{background:rgba(0,0,0,0) !important}div:where(.swal2-container).swal2-top-start,div:where(.swal2-container).swal2-center-start,div:where(.swal2-container).swal2-bottom-start{grid-template-columns:minmax(0, 1fr) auto auto}div:where(.swal2-container).swal2-top,div:where(.swal2-container).swal2-center,div:where(.swal2-container).swal2-bottom{grid-template-columns:auto minmax(0, 1fr) auto}div:where(.swal2-container).swal2-top-end,div:where(.swal2-container).swal2-center-end,div:where(.swal2-container).swal2-bottom-end{grid-template-columns:auto auto minmax(0, 1fr)}div:where(.swal2-container).swal2-top-start>.swal2-popup{align-self:start}div:where(.swal2-container).swal2-top>.swal2-popup{grid-column:2;place-self:start center}div:where(.swal2-container).swal2-top-end>.swal2-popup,div:where(.swal2-container).swal2-top-right>.swal2-popup{grid-column:3;place-self:start end}div:where(.swal2-container).swal2-center-start>.swal2-popup,div:where(.swal2-container).swal2-center-left>.swal2-popup{grid-row:2;align-self:center}div:where(.swal2-container).swal2-center>.swal2-popup{grid-column:2;grid-row:2;place-self:center center}div:where(.swal2-container).swal2-center-end>.swal2-popup,div:where(.swal2-container).swal2-center-right>.swal2-popup{grid-column:3;grid-row:2;place-self:center end}div:where(.swal2-container).swal2-bottom-start>.swal2-popup,div:where(.swal2-container).swal2-bottom-left>.swal2-popup{grid-column:1;grid-row:3;align-self:end}div:where(.swal2-container).swal2-bottom>.swal2-popup{grid-column:2;grid-row:3;place-self:end center}div:where(.swal2-container).swal2-bottom-end>.swal2-popup,div:where(.swal2-container).swal2-bottom-right>.swal2-popup{grid-column:3;grid-row:3;place-self:end end}div:where(.swal2-container).swal2-grow-row>.swal2-popup,div:where(.swal2-container).swal2-grow-fullscreen>.swal2-popup{grid-column:1/4;width:100%}div:where(.swal2-container).swal2-grow-column>.swal2-popup,div:where(.swal2-container).swal2-grow-fullscreen>.swal2-popup{grid-row:1/4;align-self:stretch}div:where(.swal2-container).swal2-no-transition{transition:none !important}div:where(.swal2-container)[popover]{width:auto;border:0}div:where(.swal2-container) div:where(.swal2-popup){display:none;position:relative;box-sizing:border-box;grid-template-columns:minmax(0, 100%);width:var(--swal2-width);max-width:100%;padding:var(--swal2-padding);border:var(--swal2-border);border-radius:var(--swal2-border-radius);background:var(--swal2-background);color:var(--swal2-color);font-family:inherit;font-size:1rem;container-name:swal2-popup}div:where(.swal2-container) div:where(.swal2-popup):focus{outline:none}div:where(.swal2-container) div:where(.swal2-popup).swal2-loading{overflow-y:hidden}div:where(.swal2-container) div:where(.swal2-popup).swal2-draggable{cursor:grab}div:where(.swal2-container) div:where(.swal2-popup).swal2-draggable div:where(.swal2-icon){cursor:grab}div:where(.swal2-container) div:where(.swal2-popup).swal2-dragging{cursor:grabbing}div:where(.swal2-container) div:where(.swal2-popup).swal2-dragging div:where(.swal2-icon){cursor:grabbing}div:where(.swal2-container) h2:where(.swal2-title){position:relative;max-width:100%;margin:0;padding:var(--swal2-title-padding);color:inherit;font-size:1.875em;font-weight:600;text-align:center;text-transform:none;word-wrap:break-word;cursor:initial}div:where(.swal2-container) div:where(.swal2-actions){display:flex;z-index:1;box-sizing:border-box;flex-wrap:wrap;align-items:center;justify-content:var(--swal2-actions-justify-content);width:var(--swal2-actions-width);margin:var(--swal2-actions-margin);padding:var(--swal2-actions-padding);border-radius:var(--swal2-actions-border-radius);background:var(--swal2-actions-background)}div:where(.swal2-container) div:where(.swal2-loader){display:none;align-items:center;justify-content:center;width:2.2em;height:2.2em;margin:0 1.875em;animation:swal2-rotate-loading 1.5s linear 0s infinite normal;border-width:.25em;border-style:solid;border-radius:100%;border-color:#2778c4 rgba(0,0,0,0) #2778c4 rgba(0,0,0,0)}div:where(.swal2-container) button:where(.swal2-styled){margin:.3125em;padding:.625em 1.1em;transition:var(--swal2-action-button-transition);border:none;box-shadow:0 0 0 3px rgba(0,0,0,0);font-weight:500}div:where(.swal2-container) button:where(.swal2-styled):not([disabled]){cursor:pointer}div:where(.swal2-container) button:where(.swal2-styled):where(.swal2-confirm){border-radius:var(--swal2-confirm-button-border-radius);background:initial;background-color:var(--swal2-confirm-button-background-color);box-shadow:var(--swal2-confirm-button-box-shadow);color:var(--swal2-confirm-button-color);font-size:1em}div:where(.swal2-container) button:where(.swal2-styled):where(.swal2-confirm):hover{background-color:color-mix(in srgb, var(--swal2-confirm-button-background-color), var(--swal2-action-button-hover))}div:where(.swal2-container) button:where(.swal2-styled):where(.swal2-confirm):active{background-color:color-mix(in srgb, var(--swal2-confirm-button-background-color), var(--swal2-action-button-active))}div:where(.swal2-container) button:where(.swal2-styled):where(.swal2-deny){border-radius:var(--swal2-deny-button-border-radius);background:initial;background-color:var(--swal2-deny-button-background-color);box-shadow:var(--swal2-deny-button-box-shadow);color:var(--swal2-deny-button-color);font-size:1em}div:where(.swal2-container) button:where(.swal2-styled):where(.swal2-deny):hover{background-color:color-mix(in srgb, var(--swal2-deny-button-background-color), var(--swal2-action-button-hover))}div:where(.swal2-container) button:where(.swal2-styled):where(.swal2-deny):active{background-color:color-mix(in srgb, var(--swal2-deny-button-background-color), var(--swal2-action-button-active))}div:where(.swal2-container) button:where(.swal2-styled):where(.swal2-cancel){border-radius:var(--swal2-cancel-button-border-radius);background:initial;background-color:var(--swal2-cancel-button-background-color);box-shadow:var(--swal2-cancel-button-box-shadow);color:var(--swal2-cancel-button-color);font-size:1em}div:where(.swal2-container) button:where(.swal2-styled):where(.swal2-cancel):hover{background-color:color-mix(in srgb, var(--swal2-cancel-button-background-color), var(--swal2-action-button-hover))}div:where(.swal2-container) button:where(.swal2-styled):where(.swal2-cancel):active{background-color:color-mix(in srgb, var(--swal2-cancel-button-background-color), var(--swal2-action-button-active))}div:where(.swal2-container) button:where(.swal2-styled):focus-visible{outline:none;box-shadow:var(--swal2-action-button-focus-box-shadow)}div:where(.swal2-container) button:where(.swal2-styled)[disabled]:not(.swal2-loading){opacity:.4}div:where(.swal2-container) button:where(.swal2-styled)::-moz-focus-inner{border:0}div:where(.swal2-container) div:where(.swal2-footer){margin:1em 0 0;padding:1em 1em 0;border-top:1px solid var(--swal2-footer-border-color);background:var(--swal2-footer-background);color:var(--swal2-footer-color);font-size:1em;text-align:center;cursor:initial}div:where(.swal2-container) .swal2-timer-progress-bar-container{position:absolute;right:0;bottom:0;left:0;grid-column:auto !important;overflow:hidden;border-bottom-right-radius:var(--swal2-border-radius);border-bottom-left-radius:var(--swal2-border-radius)}div:where(.swal2-container) div:where(.swal2-timer-progress-bar){width:100%;height:.25em;background:var(--swal2-timer-progress-bar-background)}div:where(.swal2-container) img:where(.swal2-image){max-width:100%;margin:2em auto 1em;cursor:initial}div:where(.swal2-container) button:where(.swal2-close){position:var(--swal2-close-button-position);inset:var(--swal2-close-button-inset);z-index:2;align-items:center;justify-content:center;width:1.2em;height:1.2em;margin-top:0;margin-right:0;margin-bottom:-1.2em;padding:0;overflow:hidden;transition:var(--swal2-close-button-transition);border:none;border-radius:var(--swal2-border-radius);outline:var(--swal2-close-button-outline);background:rgba(0,0,0,0);color:var(--swal2-close-button-color);font-family:monospace;font-size:var(--swal2-close-button-font-size);cursor:pointer;justify-self:end}div:where(.swal2-container) button:where(.swal2-close):hover{transform:var(--swal2-close-button-hover-transform);background:rgba(0,0,0,0);color:#f27474}div:where(.swal2-container) button:where(.swal2-close):focus-visible{outline:none;box-shadow:var(--swal2-close-button-focus-box-shadow)}div:where(.swal2-container) button:where(.swal2-close)::-moz-focus-inner{border:0}div:where(.swal2-container) div:where(.swal2-html-container){z-index:1;justify-content:center;margin:0;padding:var(--swal2-html-container-padding);overflow:auto;color:inherit;font-size:1.125em;font-weight:normal;line-height:normal;text-align:center;word-wrap:break-word;word-break:break-word;cursor:initial}div:where(.swal2-container) input:where(.swal2-input),div:where(.swal2-container) input:where(.swal2-file),div:where(.swal2-container) textarea:where(.swal2-textarea),div:where(.swal2-container) select:where(.swal2-select),div:where(.swal2-container) div:where(.swal2-radio),div:where(.swal2-container) label:where(.swal2-checkbox){margin:1em 2em 3px}div:where(.swal2-container) input:where(.swal2-input),div:where(.swal2-container) input:where(.swal2-file),div:where(.swal2-container) textarea:where(.swal2-textarea){box-sizing:border-box;width:auto;transition:var(--swal2-input-transition);border:var(--swal2-input-border);border-radius:var(--swal2-input-border-radius);background:var(--swal2-input-background);box-shadow:var(--swal2-input-box-shadow);color:inherit;font-size:1.125em}div:where(.swal2-container) input:where(.swal2-input).swal2-inputerror,div:where(.swal2-container) input:where(.swal2-file).swal2-inputerror,div:where(.swal2-container) textarea:where(.swal2-textarea).swal2-inputerror{border-color:#f27474 !important;box-shadow:0 0 2px #f27474 !important}div:where(.swal2-container) input:where(.swal2-input):hover,div:where(.swal2-container) input:where(.swal2-file):hover,div:where(.swal2-container) textarea:where(.swal2-textarea):hover{box-shadow:var(--swal2-input-hover-box-shadow)}div:where(.swal2-container) input:where(.swal2-input):focus,div:where(.swal2-container) input:where(.swal2-file):focus,div:where(.swal2-container) textarea:where(.swal2-textarea):focus{border:var(--swal2-input-focus-border);outline:none;box-shadow:var(--swal2-input-focus-box-shadow)}div:where(.swal2-container) input:where(.swal2-input)::placeholder,div:where(.swal2-container) input:where(.swal2-file)::placeholder,div:where(.swal2-container) textarea:where(.swal2-textarea)::placeholder{color:#ccc}div:where(.swal2-container) .swal2-range{margin:1em 2em 3px;background:var(--swal2-background)}div:where(.swal2-container) .swal2-range input{width:80%}div:where(.swal2-container) .swal2-range output{width:20%;color:inherit;font-weight:600;text-align:center}div:where(.swal2-container) .swal2-range input,div:where(.swal2-container) .swal2-range output{height:2.625em;padding:0;font-size:1.125em;line-height:2.625em}div:where(.swal2-container) .swal2-input{height:2.625em;padding:0 .75em}div:where(.swal2-container) .swal2-file{width:75%;margin-right:auto;margin-left:auto;background:var(--swal2-input-background);font-size:1.125em}div:where(.swal2-container) .swal2-textarea{height:6.75em;padding:.75em}div:where(.swal2-container) .swal2-select{min-width:50%;max-width:100%;padding:.375em .625em;background:var(--swal2-input-background);color:inherit;font-size:1.125em}div:where(.swal2-container) .swal2-radio,div:where(.swal2-container) .swal2-checkbox{align-items:center;justify-content:center;background:var(--swal2-background);color:inherit}div:where(.swal2-container) .swal2-radio label,div:where(.swal2-container) .swal2-checkbox label{margin:0 .6em;font-size:1.125em}div:where(.swal2-container) .swal2-radio input,div:where(.swal2-container) .swal2-checkbox input{flex-shrink:0;margin:0 .4em}div:where(.swal2-container) label:where(.swal2-input-label){display:flex;justify-content:center;margin:1em auto 0}div:where(.swal2-container) div:where(.swal2-validation-message){align-items:center;justify-content:center;margin:1em 0 0;padding:.625em;overflow:hidden;background:var(--swal2-validation-message-background);color:var(--swal2-validation-message-color);font-size:1em;font-weight:300}div:where(.swal2-container) div:where(.swal2-validation-message)::before{content:"!";display:inline-block;width:1.5em;min-width:1.5em;height:1.5em;margin:0 .625em;border-radius:50%;background-color:#f27474;color:#fff;font-weight:600;line-height:1.5em;text-align:center}div:where(.swal2-container) .swal2-progress-steps{flex-wrap:wrap;align-items:center;max-width:100%;margin:1.25em auto;padding:0;background:rgba(0,0,0,0);font-weight:600}div:where(.swal2-container) .swal2-progress-steps li{display:inline-block;position:relative}div:where(.swal2-container) .swal2-progress-steps .swal2-progress-step{z-index:20;flex-shrink:0;width:2em;height:2em;border-radius:2em;background:#2778c4;color:#fff;line-height:2em;text-align:center}div:where(.swal2-container) .swal2-progress-steps .swal2-progress-step.swal2-active-progress-step{background:#2778c4}div:where(.swal2-container) .swal2-progress-steps .swal2-progress-step.swal2-active-progress-step~.swal2-progress-step{background:var(--swal2-progress-step-background);color:#fff}div:where(.swal2-container) .swal2-progress-steps .swal2-progress-step.swal2-active-progress-step~.swal2-progress-step-line{background:var(--swal2-progress-step-background)}div:where(.swal2-container) .swal2-progress-steps .swal2-progress-step-line{z-index:10;flex-shrink:0;width:2.5em;height:.4em;margin:0 -1px;background:#2778c4}div:where(.swal2-icon){position:relative;box-sizing:content-box;justify-content:center;width:5em;height:5em;margin:2.5em auto .6em;zoom:var(--swal2-icon-zoom);border:.25em solid rgba(0,0,0,0);border-radius:50%;border-color:#000;font-family:inherit;line-height:5em;cursor:default;user-select:none}div:where(.swal2-icon) .swal2-icon-content{display:flex;align-items:center;font-size:3.75em}div:where(.swal2-icon).swal2-error{border-color:#f27474;color:#f27474}div:where(.swal2-icon).swal2-error .swal2-x-mark{position:relative;flex-grow:1}div:where(.swal2-icon).swal2-error [class^=swal2-x-mark-line]{display:block;position:absolute;top:2.3125em;width:2.9375em;height:.3125em;border-radius:.125em;background-color:#f27474}div:where(.swal2-icon).swal2-error [class^=swal2-x-mark-line][class$=left]{left:1.0625em;transform:rotate(45deg)}div:where(.swal2-icon).swal2-error [class^=swal2-x-mark-line][class$=right]{right:1em;transform:rotate(-45deg)}@container swal2-popup style(--swal2-icon-animations:true){div:where(.swal2-icon).swal2-error.swal2-icon-show{animation:swal2-animate-error-icon .5s}div:where(.swal2-icon).swal2-error.swal2-icon-show .swal2-x-mark{animation:swal2-animate-error-x-mark .5s}}div:where(.swal2-icon).swal2-warning{border-color:#f8bb86;color:#f8bb86}@container swal2-popup style(--swal2-icon-animations:true){div:where(.swal2-icon).swal2-warning.swal2-icon-show{animation:swal2-animate-error-icon .5s}div:where(.swal2-icon).swal2-warning.swal2-icon-show .swal2-icon-content{animation:swal2-animate-i-mark .5s}}div:where(.swal2-icon).swal2-info{border-color:#3fc3ee;color:#3fc3ee}@container swal2-popup style(--swal2-icon-animations:true){div:where(.swal2-icon).swal2-info.swal2-icon-show{animation:swal2-animate-error-icon .5s}div:where(.swal2-icon).swal2-info.swal2-icon-show .swal2-icon-content{animation:swal2-animate-i-mark .8s}}div:where(.swal2-icon).swal2-question{border-color:#87adbd;color:#87adbd}@container swal2-popup style(--swal2-icon-animations:true){div:where(.swal2-icon).swal2-question.swal2-icon-show{animation:swal2-animate-error-icon .5s}div:where(.swal2-icon).swal2-question.swal2-icon-show .swal2-icon-content{animation:swal2-animate-question-mark .8s}}div:where(.swal2-icon).swal2-success{border-color:#a5dc86;color:#a5dc86}div:where(.swal2-icon).swal2-success [class^=swal2-success-circular-line]{position:absolute;width:3.75em;height:7.5em;border-radius:50%}div:where(.swal2-icon).swal2-success [class^=swal2-success-circular-line][class$=left]{top:-0.4375em;left:-2.0635em;transform:rotate(-45deg);transform-origin:3.75em 3.75em;border-radius:7.5em 0 0 7.5em}div:where(.swal2-icon).swal2-success [class^=swal2-success-circular-line][class$=right]{top:-0.6875em;left:1.875em;transform:rotate(-45deg);transform-origin:0 3.75em;border-radius:0 7.5em 7.5em 0}div:where(.swal2-icon).swal2-success .swal2-success-ring{position:absolute;z-index:2;top:-0.25em;left:-0.25em;box-sizing:content-box;width:100%;height:100%;border:.25em solid rgba(165,220,134,.3);border-radius:50%}div:where(.swal2-icon).swal2-success .swal2-success-fix{position:absolute;z-index:1;top:.5em;left:1.625em;width:.4375em;height:5.625em;transform:rotate(-45deg)}div:where(.swal2-icon).swal2-success [class^=swal2-success-line]{display:block;position:absolute;z-index:2;height:.3125em;border-radius:.125em;background-color:#a5dc86}div:where(.swal2-icon).swal2-success [class^=swal2-success-line][class$=tip]{top:2.875em;left:.8125em;width:1.5625em;transform:rotate(45deg)}div:where(.swal2-icon).swal2-success [class^=swal2-success-line][class$=long]{top:2.375em;right:.5em;width:2.9375em;transform:rotate(-45deg)}@container swal2-popup style(--swal2-icon-animations:true){div:where(.swal2-icon).swal2-success.swal2-icon-show .swal2-success-line-tip{animation:swal2-animate-success-line-tip .75s}div:where(.swal2-icon).swal2-success.swal2-icon-show .swal2-success-line-long{animation:swal2-animate-success-line-long .75s}div:where(.swal2-icon).swal2-success.swal2-icon-show .swal2-success-circular-line-right{animation:swal2-rotate-success-circular-line 4.25s ease-in}}[class^=swal2]{-webkit-tap-highlight-color:rgba(0,0,0,0)}.swal2-show{animation:var(--swal2-show-animation)}.swal2-hide{animation:var(--swal2-hide-animation)}.swal2-noanimation{transition:none}.swal2-scrollbar-measure{position:absolute;top:-9999px;width:50px;height:50px;overflow:scroll}.swal2-rtl .swal2-close{margin-right:initial;margin-left:0}.swal2-rtl .swal2-timer-progress-bar{right:0;left:auto}.swal2-toast{box-sizing:border-box;grid-column:1/4 !important;grid-row:1/4 !important;grid-template-columns:min-content auto min-content;padding:1em;overflow-y:hidden;border:var(--swal2-toast-border);background:var(--swal2-background);box-shadow:var(--swal2-toast-box-shadow);pointer-events:all}.swal2-toast>*{grid-column:2}.swal2-toast h2:where(.swal2-title){margin:.5em 1em;padding:0;font-size:1em;text-align:initial}.swal2-toast .swal2-loading{justify-content:center}.swal2-toast input:where(.swal2-input){height:2em;margin:.5em;font-size:1em}.swal2-toast .swal2-validation-message{font-size:1em}.swal2-toast div:where(.swal2-footer){margin:.5em 0 0;padding:.5em 0 0;font-size:.8em}.swal2-toast button:where(.swal2-close){grid-column:3/3;grid-row:1/99;align-self:center;width:.8em;height:.8em;margin:0;font-size:2em}.swal2-toast div:where(.swal2-html-container){margin:.5em 1em;padding:0;overflow:initial;font-size:1em;text-align:initial}.swal2-toast div:where(.swal2-html-container):empty{padding:0}.swal2-toast .swal2-loader{grid-column:1;grid-row:1/99;align-self:center;width:2em;height:2em;margin:.25em}.swal2-toast .swal2-icon{grid-column:1;grid-row:1/99;align-self:center;width:2em;min-width:2em;height:2em;margin:0 .5em 0 0}.swal2-toast .swal2-icon .swal2-icon-content{display:flex;align-items:center;font-size:1.8em;font-weight:bold}.swal2-toast .swal2-icon.swal2-success .swal2-success-ring{width:2em;height:2em}.swal2-toast .swal2-icon.swal2-error [class^=swal2-x-mark-line]{top:.875em;width:1.375em}.swal2-toast .swal2-icon.swal2-error [class^=swal2-x-mark-line][class$=left]{left:.3125em}.swal2-toast .swal2-icon.swal2-error [class^=swal2-x-mark-line][class$=right]{right:.3125em}.swal2-toast div:where(.swal2-actions){justify-content:flex-start;height:auto;margin:0;margin-top:.5em;padding:0 .5em}.swal2-toast button:where(.swal2-styled){margin:.25em .5em;padding:.4em .6em;font-size:1em}.swal2-toast .swal2-success{border-color:#a5dc86}.swal2-toast .swal2-success [class^=swal2-success-circular-line]{position:absolute;width:1.6em;height:3em;border-radius:50%}.swal2-toast .swal2-success [class^=swal2-success-circular-line][class$=left]{top:-0.8em;left:-0.5em;transform:rotate(-45deg);transform-origin:2em 2em;border-radius:4em 0 0 4em}.swal2-toast .swal2-success [class^=swal2-success-circular-line][class$=right]{top:-0.25em;left:.9375em;transform-origin:0 1.5em;border-radius:0 4em 4em 0}.swal2-toast .swal2-success .swal2-success-ring{width:2em;height:2em}.swal2-toast .swal2-success .swal2-success-fix{top:0;left:.4375em;width:.4375em;height:2.6875em}.swal2-toast .swal2-success [class^=swal2-success-line]{height:.3125em}.swal2-toast .swal2-success [class^=swal2-success-line][class$=tip]{top:1.125em;left:.1875em;width:.75em}.swal2-toast .swal2-success [class^=swal2-success-line][class$=long]{top:.9375em;right:.1875em;width:1.375em}@container swal2-popup style(--swal2-icon-animations:true){.swal2-toast .swal2-success.swal2-icon-show .swal2-success-line-tip{animation:swal2-toast-animate-success-line-tip .75s}.swal2-toast .swal2-success.swal2-icon-show .swal2-success-line-long{animation:swal2-toast-animate-success-line-long .75s}}.swal2-toast.swal2-show{animation:var(--swal2-toast-show-animation)}.swal2-toast.swal2-hide{animation:var(--swal2-toast-hide-animation)}@keyframes swal2-show{0%{transform:scale(0.7)}45%{transform:scale(1.05)}80%{transform:scale(0.95)}100%{transform:scale(1)}}@keyframes swal2-hide{0%{transform:scale(1);opacity:1}100%{transform:scale(0.5);opacity:0}}@keyframes swal2-animate-success-line-tip{0%{top:1.1875em;left:.0625em;width:0}54%{top:1.0625em;left:.125em;width:0}70%{top:2.1875em;left:-0.375em;width:3.125em}84%{top:3em;left:1.3125em;width:1.0625em}100%{top:2.8125em;left:.8125em;width:1.5625em}}@keyframes swal2-animate-success-line-long{0%{top:3.375em;right:2.875em;width:0}65%{top:3.375em;right:2.875em;width:0}84%{top:2.1875em;right:0;width:3.4375em}100%{top:2.375em;right:.5em;width:2.9375em}}@keyframes swal2-rotate-success-circular-line{0%{transform:rotate(-45deg)}5%{transform:rotate(-45deg)}12%{transform:rotate(-405deg)}100%{transform:rotate(-405deg)}}@keyframes swal2-animate-error-x-mark{0%{margin-top:1.625em;transform:scale(0.4);opacity:0}50%{margin-top:1.625em;transform:scale(0.4);opacity:0}80%{margin-top:-0.375em;transform:scale(1.15)}100%{margin-top:0;transform:scale(1);opacity:1}}@keyframes swal2-animate-error-icon{0%{transform:rotateX(100deg);opacity:0}100%{transform:rotateX(0deg);opacity:1}}@keyframes swal2-rotate-loading{0%{transform:rotate(0deg)}100%{transform:rotate(360deg)}}@keyframes swal2-animate-question-mark{0%{transform:rotateY(-360deg)}100%{transform:rotateY(0)}}@keyframes swal2-animate-i-mark{0%{transform:rotateZ(45deg);opacity:0}25%{transform:rotateZ(-25deg);opacity:.4}50%{transform:rotateZ(15deg);opacity:.8}75%{transform:rotateZ(-5deg);opacity:1}100%{transform:rotateX(0);opacity:1}}@keyframes swal2-toast-show{0%{transform:translateY(-0.625em) rotateZ(2deg)}33%{transform:translateY(0) rotateZ(-2deg)}66%{transform:translateY(0.3125em) rotateZ(2deg)}100%{transform:translateY(0) rotateZ(0deg)}}@keyframes swal2-toast-hide{100%{transform:rotateZ(1deg);opacity:0}}@keyframes swal2-toast-animate-success-line-tip{0%{top:.5625em;left:.0625em;width:0}54%{top:.125em;left:.125em;width:0}70%{top:.625em;left:-0.25em;width:1.625em}84%{top:1.0625em;left:.75em;width:.5em}100%{top:1.125em;left:.1875em;width:.75em}}@keyframes swal2-toast-animate-success-line-long{0%{top:1.625em;right:1.375em;width:0}65%{top:1.25em;right:.9375em;width:0}84%{top:.9375em;right:0;width:1.125em}100%{top:.9375em;right:.1875em;width:1.375em}}</style><meta http-equiv="origin-trial" content="AlK2UR5SkAlj8jjdEc9p3F3xuFYlF6LYjAML3EOqw1g26eCwWPjdmecULvBH5MVPoqKYrOfPhYVL71xAXI1IBQoAAAB8eyJvcmlnaW4iOiJodHRwczovL2RvdWJsZWNsaWNrLm5ldDo0NDMiLCJmZWF0dXJlIjoiV2ViVmlld1hSZXF1ZXN0ZWRXaXRoRGVwcmVjYXRpb24iLCJleHBpcnkiOjE3NTgwNjcxOTksImlzU3ViZG9tYWluIjp0cnVlfQ=="><meta http-equiv="origin-trial" content="Amm8/NmvvQfhwCib6I7ZsmUxiSCfOxWxHayJwyU1r3gRIItzr7bNQid6O8ZYaE1GSQTa69WwhPC9flq/oYkRBwsAAACCeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZXN5bmRpY2F0aW9uLmNvbTo0NDMiLCJmZWF0dXJlIjoiV2ViVmlld1hSZXF1ZXN0ZWRXaXRoRGVwcmVjYXRpb24iLCJleHBpcnkiOjE3NTgwNjcxOTksImlzU3ViZG9tYWluIjp0cnVlfQ=="><meta http-equiv="origin-trial" content="A9nrunKdU5m96PSN1XsSGr3qOP0lvPFUB2AiAylCDlN5DTl17uDFkpQuHj1AFtgWLxpLaiBZuhrtb2WOu7ofHwEAAACKeyJvcmlnaW4iOiJodHRwczovL2RvdWJsZWNsaWNrLm5ldDo0NDMiLCJmZWF0dXJlIjoiQUlQcm9tcHRBUElNdWx0aW1vZGFsSW5wdXQiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlLCJpc1RoaXJkUGFydHkiOnRydWV9"><meta http-equiv="origin-trial" content="A93bovR+QVXNx2/38qDbmeYYf1wdte9EO37K9eMq3r+541qo0byhYU899BhPB7Cv9QqD7wIbR1B6OAc9kEfYCA4AAACQeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZXN5bmRpY2F0aW9uLmNvbTo0NDMiLCJmZWF0dXJlIjoiQUlQcm9tcHRBUElNdWx0aW1vZGFsSW5wdXQiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlLCJpc1RoaXJkUGFydHkiOnRydWV9"><meta http-equiv="origin-trial" content="A1S5fojrAunSDrFbD8OfGmFHdRFZymSM/1ss3G+NEttCLfHkXvlcF6LGLH8Mo5PakLO1sCASXU1/gQf6XGuTBgwAAACQeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZXRhZ3NlcnZpY2VzLmNvbTo0NDMiLCJmZWF0dXJlIjoiQUlQcm9tcHRBUElNdWx0aW1vZGFsSW5wdXQiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlLCJpc1RoaXJkUGFydHkiOnRydWV9"><style type="text/css">img[onload^="SVGInject("]{visibility:hidden;}</style></head>
+
+
+
+<body>
+
+  <div class="page-loader done"></div>
+
+  <div class="content-wrapper">
+
+    
+
+	<style>
+  #navbarTogglerDemo03 ul{
+    gap: 5px;
+    align-items: flex-end;
+    padding-bottom: 5px;
+  }
+  @media(min-width: 768px){
+    #navbarTogglerDemo03{
+      position: absolute;
+      right: 20px;
+    }
+  }
+  #navid{
+    padding: 0 20px;
+  }
+</style>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+<link rel="stylesheet" type="text/css" media="all" href="/assets/css/daterangepicker.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script type="text/javascript" src="/assets/js/moment.min.js"></script>
+<script type="text/javascript" src="/assets/js/daterangepicker.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<header class="wrapper bg-blue">
+  <nav id="navid" class="navbar navbar-expand-md extended extended-alt navbar-blue navbar-bg-blue">
+    <nav class="nav social social-white" style="position: fixed;
+        flex-direction: column;
+        left: 10px;
+        bottom: 10px;
+        gap: 5px;">
+      <a style="box-shadow: 0 0 2px #000;" href="https://twitter.com/muchoauto" class="btn btn-circle btn-sm btn-twitter">
+        <i class="uil uil-twitter"></i>
+      </a>
+      <a style="box-shadow: 0 0 2px #000;" href="https://www.facebook.com/Muchoauto-103282725757923" class="btn btn-circle btn-sm btn-facebook">
+        <i class="uil uil-facebook-f"></i>
+      </a>
+      <a style="box-shadow: 0 0 2px #000;" href="https://www.instagram.com/muchoauto.com.do" class="btn btn-circle btn-sm btn-instagram">
+        <i class="uil uil-instagram"></i>
+      </a>
+      <a style="box-shadow: 0 0 2px #000;" href="https://www.youtube.com/channel/UCoxXIeYGBW6wdQE6T1SZu0Q/featured" class="btn btn-circle btn-sm btn-youtube">
+        <i class="uil uil-youtube"></i>
+      </a>
+    </nav>
+    <div class="navbar-brand">
+      <a href="../index.php">
+        <img src="../assets/img/Logo-Negativo.png" srcset="../assets/img/Logo-Negativo.png 2x" alt="">
+      </a>
+    </div>
+    <button class="navbar-toggler collapsed" type="button" data-toggle="collapse" data-target="#navbarTogglerDemo03" aria-controls="navbarTogglerDemo03" aria-expanded="false" aria-label="Toggle navigation">
+      <div style="
+          width: 30px;
+          height: 30px;
+        ">
+        <svg viewBox="0 0 30 30" xmlns="http://www.w3.org/2000/svg"><path stroke="rgba(255, 255, 255, 0.5)" stroke-width="2" stroke-linecap="round" stroke-miterlimit="10" d="M4 7h22M4 15h22M4 23h22"></path></svg>
+      </div>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarTogglerDemo03">
+      <ul class="navbar-nav mr-auto">
+              <li class="topbar nav-item d-flex flex-row justify-content-lg-center align-items-center">
+          <a href="/sign/profile.php" class="btn btn-soft-primary rounded">
+            <i class="uil uil-user"> </i>
+            &nbsp;Mi Perfil
+          </a>
+        </li>
+        <li class="topbar nav-item d-flex flex-row justify-content-lg-center align-items-center">
+          <a href="/sign/sub_pub.php" class="btn btn-soft-primary rounded ">
+            <i class="uil uil-plus-circle"></i>
+            &nbsp; Publicar Anuncio</a>
+        </li>
+            </ul>
+    </div>
+    
+    <div style="width:100%;height: 0;"></div>
+    <div class="navbar-collapse-wrapper bg-white d-flex flex-row align-items-center justify-content-between">
+
+        <!-- /.navbar-other -->
+        <div class="navbar-collapse offcanvas offcanvas-nav offcanvas-start">
+          <div class="offcanvas-header d-lg-none">
+            <h3 class="text-white fs-30 mb-0">Muchoauto</h3>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+          </div>
+
+        </div>
+        <!-- /.navbar-collapse -->
+
+        <!-- /.navbar-other -->
+      </div>
+    <!-- /.navbar-collapse-wrapper -->
+    <!-- </div> -->
+    <!-- /.container -->
+  </nav>
+  <!-- /.navbar -->
+  <div class="offcanvas offcanvas-end text-inverse" id="offcanvas-info" data-bs-scroll="false">
+    <div class="offcanvas-header">
+      <h3 class="text-white fs-30 mb-0">Muchoauto</h3>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body pb-6">
+      <div class="widget mb-8">
+        <p>Plataforma digital de comercio electrónico para comprar, vender y rentar: carros, jeepetas, camionetas,
+          motores, pasolas, botes, camiones, entre otros.</p>
+      </div>
+      <!-- /.widget -->
+      <div class="widget mb-8">
+        <h4 class="widget-title text-white mb-3">Bienvenido/@ <u><a href="./profile.php"></a></u></h4>
+
+        <h6 class="widget-title text-white mb-3">¿Deseas iniciar sesión?</h6>
+        <a href="./signin.php" class="btn btn-soft-primary rounded">Iniciar sesión</a>
+        <br>
+        <br>
+        <h6 class="widget-title text-white mb-3">¿Deseas realizar una publicación gratuita?</h6>
+        <a href="./signin.php" class="btn btn-soft-primary rounded">Publica Gratis</a>
+      </div>
+      <!-- /.widget -->
+
+      <!-- /.widget -->
+      <div class="widget">
+        <h4 class="widget-title text-white mb-3">Síguenos</h4>
+        <nav class="nav social social-white">
+          <a href="#"><i class="uil uil-twitter"></i></a>
+          <a href="#"><i class="uil uil-facebook-f"></i></a>
+          <a href="#"><i class="uil uil-dribbble"></i></a>
+          <a href="#"><i class="uil uil-instagram"></i></a>
+          <a href="#"><i class="uil uil-youtube"></i></a>
+        </nav>
+        <!-- /.social -->
+      </div>
+      <!-- /.widget -->
+    </div>
+    <!-- /.offcanvas-body -->
+  </div>
+  <!-- /.offcanvas -->
+  <div class="offcanvas offcanvas-top bg-light" id="offcanvas-search" data-bs-scroll="false">
+    <div class="container d-flex flex-row py-6">
+      <form class="search-form w-100">
+        <input id="search-form" type="text" class="form-control" placeholder="Escriba la palabra clave y presione enter">
+      </form>
+      <!-- /.search-form -->
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <!-- /.container -->
+  </div>
+  <!-- /.offcanvas -->
+</header>
+<script>
+  setTimeout(() => {
+    $.ajax({
+      method: 'GET',
+      url: "./parts/chats.php?action=rev"    }).done((data) => {
+      $('body > .allChats').remove()
+      $('body').append(data)
+    })
+  }, 2000);
+</script>
+	
+
+	<section class="wrapper image-wrapper bg-image bg-overlay bg-overlay-light-600 text-white" data-image-src="./assets/img/photos/bg42.jpg" style="background-image: url(&quot;./assets/img/photos/bg42.jpg&quot;);">
+
+	<br>
+
+	<br>
+
+	<br>
+
+	<br>
+
+	<br>
+
+	<br>
+
+	<br>
+
+	<br>
+
+	<br>
+
+	<br>
+
+      <div class="container pb-14 pb-md-16">
+
+        <div class="row">
+
+          <div class="col-lg-7 col-xl-6 col-xxl-5 mx-auto mt-n20">
+
+            <div class="card">
+
+              <div class="card-body p-11 text-center" style="padding:20px!important;">
+
+              
+
+                <form id="searchForm" class="text-start mb-3" method="post" action="./shop.php">
+
+				<section width="100%">
+
+					<div>
+
+					<div class="row">
+
+						<div class="col col-12 col-md-6 col-sm-6 col-lg-6">
+
+						
+
+							<label for="loginEmail" style="color:#112c71"><b>Marca:</b></label>
+
+							<select class="form-select" aria-label="Marca" id="seleccion" name="marca"><option value="-">Todas las Marcas</option><option value="1">Abarth</option><option value="2">Alfa Romeo</option><option value="3">Aro</option><option value="4">Asia</option><option value="5">Asia Motors</option><option value="6">Aston Martin</option><option value="7">Audi</option><option value="8">Austin</option><option value="9">Auverland</option><option value="10">Bentley</option><option value="11">Bertone</option><option value="12">Bmw</option><option value="13">Cadillac</option><option value="14">Chevrolet</option><option value="15">Chrysler</option><option value="16">Citroen</option><option value="17">Corvette</option><option value="18">Dacia</option><option value="19">Daewoo</option><option value="20">Daf</option><option value="21">Daihatsu</option><option value="22">Daimler</option><option value="23">Dodge</option><option value="24">Ferrari</option><option value="25">Fiat</option><option value="26">Ford</option><option value="27">Galloper</option><option value="28">Gmc</option><option value="29">Honda</option><option value="30">Hummer</option><option value="31">Hyundai</option><option value="32">Infiniti</option><option value="33">Innocenti</option><option value="34">Isuzu</option><option value="35">Iveco</option><option value="36">Iveco-pegaso</option><option value="37">Jaguar</option><option value="38">Jeep</option><option value="39">Kia</option><option value="40">Lada</option><option value="41">Lamborghini</option><option value="42">Lancia</option><option value="43">Land-rover</option><option value="44">Ldv</option><option value="45">Lexus</option><option value="46">Lotus</option><option value="47">Mahindra</option><option value="48">Maserati</option><option value="49">Maybach</option><option value="50">Mazda</option><option value="51">Mercedes-benz</option><option value="52">Mg</option><option value="53">Mini</option><option value="54">Mitsubishi</option><option value="55">Morgan</option><option value="56">Nissan</option><option value="57">Opel</option><option value="58">Peugeot</option><option value="59">Pontiac</option><option value="60">Porsche</option><option value="61">Renault</option><option value="62">Rolls-royce</option><option value="63">Rover</option><option value="64">Saab</option><option value="65">Santana</option><option value="66">Seat</option><option value="67">Skoda</option><option value="68">Smart</option><option value="69">Ssangyong</option><option value="70">Subaru</option><option value="71">Suzuki</option><option value="72">Talbot</option><option value="73">Tata</option><option value="74">Toyota</option><option value="75">Umm</option><option value="76">Vaz</option><option value="77">Volkswagen</option><option value="78">Volvo</option><option value="79">Wartburg</option></select> 
+
+						</div>
+
+						<div class="col col-12 col-md-6 col-sm-6 col-lg-6">
+
+							<label for="loginEmail" style="color:#112c71"><b>Modelo:</b></label>
+
+							<select class="form-select" aria-label="Modelo" id="subcategory" name="modelo">No hay resultados</select> 
+
+						</div>
+
+					</div>
+
+					<div class="row">
+
+						<div class="col col-12 col-md-6 col-sm-6 col-lg-6">
+
+							<label for="loginEmail" style="color:#112c71"><b>Desde Año:</b></label>
+
+							<select class="form-select" aria-label="AñoFrom" name="anodes">
+
+								<option value="-">-</option>
+
+								
+								<option value="2025">2025</option>
+
+								
+								<option value="2024">2024</option>
+
+								
+								<option value="2023">2023</option>
+
+								
+								<option value="2022">2022</option>
+
+								
+								<option value="2021">2021</option>
+
+								
+								<option value="2020">2020</option>
+
+								
+								<option value="2019">2019</option>
+
+								
+								<option value="2018">2018</option>
+
+								
+								<option value="2017">2017</option>
+
+								
+								<option value="2016">2016</option>
+
+								
+								<option value="2015">2015</option>
+
+								
+								<option value="2014">2014</option>
+
+								
+								<option value="2013">2013</option>
+
+								
+								<option value="2012">2012</option>
+
+								
+								<option value="2011">2011</option>
+
+								
+								<option value="2010">2010</option>
+
+								
+								<option value="2009">2009</option>
+
+								
+								<option value="2008">2008</option>
+
+								
+								<option value="2007">2007</option>
+
+								
+								<option value="2006">2006</option>
+
+								
+								<option value="2005">2005</option>
+
+								
+								<option value="2004">2004</option>
+
+								
+								<option value="2003">2003</option>
+
+								
+								<option value="2002">2002</option>
+
+								
+								<option value="2001">2001</option>
+
+								
+								<option value="2000">2000</option>
+
+								
+								<option value="1999">1999</option>
+
+								
+								<option value="1998">1998</option>
+
+								
+								<option value="1997">1997</option>
+
+								
+								<option value="1996">1996</option>
+
+								
+								<option value="1995">1995</option>
+
+								
+								<option value="1994">1994</option>
+
+								
+								<option value="1993">1993</option>
+
+								
+								<option value="1992">1992</option>
+
+								
+								<option value="1991">1991</option>
+
+								
+								<option value="1990">1990</option>
+
+								
+								<option value="1989">1989</option>
+
+								
+								<option value="1988">1988</option>
+
+								
+								<option value="1987">1987</option>
+
+								
+								<option value="1986">1986</option>
+
+								
+								<option value="1985">1985</option>
+
+								
+								<option value="1984">1984</option>
+
+								
+								<option value="1983">1983</option>
+
+								
+								<option value="1982">1982</option>
+
+								
+								<option value="1981">1981</option>
+
+								
+								<option value="1980">1980</option>
+
+								
+								<option value="1979">1979</option>
+
+								
+								<option value="1978">1978</option>
+
+								
+								<option value="1977">1977</option>
+
+								
+								<option value="1976">1976</option>
+
+								
+								<option value="1975">1975</option>
+
+								
+								<option value="1974">1974</option>
+
+								
+								<option value="1973">1973</option>
+
+								
+								<option value="1972">1972</option>
+
+								
+								<option value="1971">1971</option>
+
+								
+								<option value="1970">1970</option>
+
+								
+							</select>
+
+						</div>
+
+						<div class="col col-12 col-md-6 col-sm-6 col-lg-6">
+
+							<label for="loginEmail" style="color:#112c71"><b>Hasta Año:</b></label>
+
+							<select class="form-select" aria-label="AñoTo" name="anohas">
+
+								<option value="-">-</option>
+
+								
+								<option value="2025">2025</option>
+
+								
+								<option value="2024">2024</option>
+
+								
+								<option value="2023">2023</option>
+
+								
+								<option value="2022">2022</option>
+
+								
+								<option value="2021">2021</option>
+
+								
+								<option value="2020">2020</option>
+
+								
+								<option value="2019">2019</option>
+
+								
+								<option value="2018">2018</option>
+
+								
+								<option value="2017">2017</option>
+
+								
+								<option value="2016">2016</option>
+
+								
+								<option value="2015">2015</option>
+
+								
+								<option value="2014">2014</option>
+
+								
+								<option value="2013">2013</option>
+
+								
+								<option value="2012">2012</option>
+
+								
+								<option value="2011">2011</option>
+
+								
+								<option value="2010">2010</option>
+
+								
+								<option value="2009">2009</option>
+
+								
+								<option value="2008">2008</option>
+
+								
+								<option value="2007">2007</option>
+
+								
+								<option value="2006">2006</option>
+
+								
+								<option value="2005">2005</option>
+
+								
+								<option value="2004">2004</option>
+
+								
+								<option value="2003">2003</option>
+
+								
+								<option value="2002">2002</option>
+
+								
+								<option value="2001">2001</option>
+
+								
+								<option value="2000">2000</option>
+
+								
+								<option value="1999">1999</option>
+
+								
+								<option value="1998">1998</option>
+
+								
+								<option value="1997">1997</option>
+
+								
+								<option value="1996">1996</option>
+
+								
+								<option value="1995">1995</option>
+
+								
+								<option value="1994">1994</option>
+
+								
+								<option value="1993">1993</option>
+
+								
+								<option value="1992">1992</option>
+
+								
+								<option value="1991">1991</option>
+
+								
+								<option value="1990">1990</option>
+
+								
+								<option value="1989">1989</option>
+
+								
+								<option value="1988">1988</option>
+
+								
+								<option value="1987">1987</option>
+
+								
+								<option value="1986">1986</option>
+
+								
+								<option value="1985">1985</option>
+
+								
+								<option value="1984">1984</option>
+
+								
+								<option value="1983">1983</option>
+
+								
+								<option value="1982">1982</option>
+
+								
+								<option value="1981">1981</option>
+
+								
+								<option value="1980">1980</option>
+
+								
+								<option value="1979">1979</option>
+
+								
+								<option value="1978">1978</option>
+
+								
+								<option value="1977">1977</option>
+
+								
+								<option value="1976">1976</option>
+
+								
+								<option value="1975">1975</option>
+
+								
+								<option value="1974">1974</option>
+
+								
+								<option value="1973">1973</option>
+
+								
+								<option value="1972">1972</option>
+
+								
+								<option value="1971">1971</option>
+
+								
+								<option value="1970">1970</option>
+
+								
+							</select>
+
+						</div>
+
+					</div>
+
+					<div class="row">
+
+						<div class="col col-12 col-md-6 col-sm-6 col-lg-6">
+
+						<label for="loginEmail" style="color:#112c71"><b>Precio:</b></label>
+
+							<select class="form-select" aria-label="Precio" name="preciohas">
+
+								<option value="-">-</option>
+
+								<option value="100000">Menor a 100,000</option>
+
+								<option value="500000">Menor a 500,000</option>
+
+								<option value="1000000">Menor a 1,000,000</option>
+
+								<option value="2000000">Menor a 2,000,000</option>
+
+								<option value="3000000">Menor a 3,000,000</option>
+
+								<option value="4000000">Menor a 4,000,000</option>
+
+								<option value="8000000">Menor a 8,000,000</option>
+
+							</select>
+
+						</div>
+
+						<div class="col col-12 col-md-6 col-sm-6 col-lg-6">
+
+							<label for="loginEmail" style="color:#112c71"><b>Estado:</b></label>
+
+							<select class="form-select" aria-label="Estado" name="estado">
+
+								<option value="-">-</option>
+
+								<option value="Nuevo">Nuevo</option>
+
+								<option value="Usado">Usado</option>
+
+							</select>
+
+						</div>
+
+					</div>
+
+					<!--<div class="row" style="padding: 15px;">
+
+						<div class="form-check col col-md-4 col-sm-4 col-lg-4 col-12">
+
+							<input class="form-check-input radioTipo" type="radio" name="flexRadioDefault" id="flexRadioDefault1" checked onclick="toggle(this)" value="-"/>
+
+							<label class="form-check-label" for="flexRadioDefault1"><h6> Todos </h6></label>
+
+						</div>
+
+						<div class="form-check col col-md-4 col-sm-4 col-lg-4 col-12">
+
+							<input class="form-check-input radioTipo" type="radio" name="flexRadioDefault" id="flexRadioDefault2" onclick="toggle(this)" value="a" />
+
+							<label class="form-check-label" for="flexRadioDefault2"><h6> Venta &nbsp;</h6></label>
+
+						</div>
+
+						<div class="form-check col col-md-4 col-sm-4 col-lg-4 col-12">
+
+							<input class="form-check-input radioTipo" type="radio" name="flexRadioDefault" id="flexRadioDefault3" onclick="toggle(this)" value="b"/>
+
+							<label class="form-check-label" for="flexRadioDefault3"><h6> Renta </h6></label>
+
+						</div>
+
+					</div>-->
+
+						<br><table width="100%" cellspacing="15" cellpadding="10">
+
+							<tbody>
+
+								<tr>
+
+									
+
+									
+
+								</tr>
+
+							</tbody>
+
+						</table>
+
+					</div>
+
+				  </section>
+
+				  <br>
+
+                  <button class="btn btn-primary rounded-pill btn-login w-100 mb-2" type="submit">Encuéntralo Ahora</button>
+
+				  <br>
+
+                  <button id="saveFiltro" class="btn btn-primary rounded-pill btn-login w-100 mb-2" type="button">Guardar filtro</button>
+
+				  <div class="row mb-2" id="filtrosGuardados" style="display: none;">
+
+					<label for="filtrosg" style="color:#112c71"><b>Filtros Guardados:</b></label>
+
+					<div class="col">
+
+						<select class="form-select" aria-label="filtrosg" name="filtrosg" id="optsFiltrosGuardados">
+
+							<option value="-">-</option>
+
+						</select>
+
+					</div>
+
+					<div class="col col-2 z-99">
+
+						<div class="dropdown">
+
+							<button type="button" class="btn btn-outline-primary" id="g" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+
+								<i class="bi bi-three-dots-vertical"></i>
+
+							</button>
+
+							<ul class="dropdown-menu">
+
+								<li><button type="button" class="dropdown-item" id="editarBusqueda">Editar el titulo de esta busqueda</button></li>
+
+								<li><button type="button" class="dropdown-item" id="deleteFiltro">Eliminar busqueda seleccionada</button></li>
+
+								<li><button type="button" class="dropdown-item" id="deleteAllFiltros">Eliminar todas las busquedas</button></li>
+
+							</ul>
+
+						</div>
+
+					</div>
+
+				  </div>
+
+                </form>
+
+                <!--/.social -->
+
+              </div>
+
+              <!--/.card-body -->
+
+            </div>
+
+            <!--/.card -->
+
+          </div>
+
+          <!-- /column -->
+
+        </div>
+
+        <!-- /.row -->
+
+      </div>
+
+      <!-- /.container -->
+
+    </section>
+
+
+
+<!-- /inicia el código de llamado a la acción y categorías -->
+
+<div class="cta-categories-container">
+
+    <!-- Card de llamada a la acción (mantiene su estilo anterior) -->
+
+    <div class="cta-card">
+
+        <h3 class="title">¡Pon en venta tu Vehículo!</h3>
+
+        <p class="mb-4">De manera rápida y gratuita</p>
+
+        <a href="/sign/sub_pub.php" class="btn btn-primary">Publícalo ahora</a>
+
+    </div>
+
+
+
+<!-- Card de categorías -->
+
+    <div class="categories-card">
+
+        <h2 class="categories-title">Tipos de Vehículos</h2>
+
+        <div class="categories-slider">
+
+            <button class="prev-btn" disabled="">❮</button>
+
+            <div class="categories-grid">
+
+                <a href="/shop.php?cat=Jeepeta+y%2Fo+Camioneta" class="category-item">
+
+                    <img src="\assets\img\jeep-icon.png" alt="Jeepetas icon category">
+
+                    <p>Jeepetas</p>
+
+                </a>
+
+                <a href="/shop.php?cat=Carro" class="category-item">
+
+                    <img src="\assets\img\car-icono.png" alt="Carros icon category">
+
+                    <p>Carros</p>
+
+                </a>
+
+                <a href="/shop.php?cat=Accesorios+y%2Fo+Piezas" class="category-item">
+
+                    <img src="\assets\img\accesori.png" alt="Accesorios icon category">
+
+                    <p>Accesorios</p>
+
+                </a>
+
+                <a href="/shop.php?cat=Motores+y%2Fo+Pasolas" class="category-item">
+
+                    <img src="\assets\img\moto.png" alt="Motores icon category">
+
+                    <p>Motores</p>
+
+                </a>
+
+                <a href="/shop.php?cat=Camiones+y%2Fo+Vehiculos+Pesados" class="category-item">
+
+                    <img src="\assets\img\camion.png" alt="Vehículos Pesados icon category">
+
+                    <p>Vehículos Pesados</p>
+
+                </a>
+
+                <a href="/shop.php?cat=Bote" class="category-item">
+
+                    <img src="\assets\img\navegacion.png" alt="Botes icon category">
+
+                    <p>Botes</p>
+
+                </a>
+
+                <a href="/shop.php?cat=Vehiculos+Recreativos" class="category-item">
+
+                    <img src="\assets\img\recreativo.png" alt="Vehículos Recreativos icon category">
+
+                    <p>Vehículos Recreativos</p>
+
+                </a>
+
+            </div>
+
+            <button class="next-btn">❯</button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+  const prevBtn = document.querySelector('.prev-btn');
+  const nextBtn = document.querySelector('.next-btn');
+  const grid = document.querySelector('.categories-grid');
+
+  let scrollPosition = 0;
+
+  // Función para actualizar el estado de los botones
+  const updateButtons = () => {
+    const gridWidth = grid.scrollWidth; // Ancho total de los elementos
+    const visibleWidth = grid.parentElement.clientWidth; // Ancho visible del contenedor
+
+    // Deshabilitar botones en los límites
+    prevBtn.disabled = scrollPosition <= 0;
+    nextBtn.disabled = scrollPosition >= gridWidth - visibleWidth;
+  };
+
+  // Mover hacia la derecha
+  nextBtn.addEventListener('click', () => {
+    const visibleWidth = grid.parentElement.clientWidth;
+    scrollPosition = Math.min(scrollPosition + visibleWidth, grid.scrollWidth - visibleWidth);
+    grid.style.transform = `translateX(-${scrollPosition}px)`;
+    updateButtons();
+  });
+
+  // Mover hacia la izquierda
+  prevBtn.addEventListener('click', () => {
+    const visibleWidth = grid.parentElement.clientWidth;
+    scrollPosition = Math.max(scrollPosition - visibleWidth, 0);
+    grid.style.transform = `translateX(-${scrollPosition}px)`;
+    updateButtons();
+  });
+
+  // Actualizar botones al cargar
+  window.addEventListener('resize', updateButtons);
+  updateButtons();
+</script>
+
+<!-- /termina el código de llamado a la acción y categorías -->
+
+
+
+
+
+
+
+	<script>
+
+		$(document).ready(function(){
+
+
+
+			const addOpt = (busqueda) => {
+
+				$('#optsFiltrosGuardados').append($('<option>', {
+
+					value: busqueda.index,
+
+					text: busqueda.nombre
+
+				}))
+
+			}
+
+
+
+			$('form#searchForm select:not(#optsFiltrosGuardados)').each(function(){
+
+				setTimeout(()=>{$(this).change()}, 300);
+
+			})
+
+
+
+			// localStorage.removeItem('filtros');
+
+
+
+			let datosBusquedas;
+
+
+
+			const refrescarBusquedas = () => {
+
+				datosBusquedas = JSON.parse(localStorage.getItem('filtros')??'[]');
+
+				if (!datosBusquedas.length)
+
+					$('#filtrosGuardados').hide();
+
+				else {
+
+					$('#optsFiltrosGuardados option').not(':first').remove();
+
+					for (let busqueda of datosBusquedas)
+
+						addOpt(busqueda);
+
+					$('#filtrosGuardados').show();
+
+				}
+
+			}
+
+
+
+			const limpiarFiltrosSelects = () => {
+
+				$('form#searchForm select:not(#optsFiltrosGuardados)').val('-').change();
+
+				$('#flexRadioDefault1').prop("checked", true);
+
+			}
+
+
+
+			const ultimoStringInc = (arrayABuscar = [], stringABuscar = '', enumerarSinEncontrar = false) => {
+
+				let nuevoNombre = '';
+
+
+
+				if (enumerarSinEncontrar)
+
+					nuevoNombre = stringABuscar + ' (1)';
+
+				else
+
+					nuevoNombre = stringABuscar;
+
+
+
+				const conCualquierNumero = new RegExp('^' + stringABuscar + ' \\(\\d+\\)$', 'i');
+
+
+
+				// Obteniendo ultimo string con su index he incrementandolo (si lo encuentra)
+
+				for (let [i, busqueda] of arrayABuscar.entries()){
+
+					let index = 1;
+
+
+
+					if (busqueda.nombre.match(conCualquierNumero)){
+
+						const obtenerNumeroParcial = new RegExp('^' + stringABuscar + ' \\(', 'i');
+
+						index = parseInt(busqueda.nombre.replace(obtenerNumeroParcial, '').replace(/\)$/)) + 1;
+
+						nuevoNombre = stringABuscar + ' (' + index + ')';
+
+					}
+
+
+
+					if (busqueda.nombre == nuevoNombre)
+
+						nuevoNombre = stringABuscar + ' (' + index + ')';
+
+				}
+
+
+
+				return nuevoNombre;
+
+			}
+
+		
+
+			refrescarBusquedas();
+
+
+
+			/**
+
+			 * Listener para agregar una nueva busqueda.
+
+			 */
+
+			$('#saveFiltro').on('click', function(){
+
+				const data = [];
+
+				const dataInputChecked = [];
+
+
+
+				for (const filtro of $('form#searchForm select:not(#optsFiltrosGuardados)'))
+
+					data.push($(filtro).val());
+
+
+
+				// dataInputChecked.push($('input[type="radio"][name="flexRadioDefault"]:checked').val())
+
+
+
+				let radioSelectedVal = $('.radioTipo:checked').val();
+
+
+
+				const nuevosFiltros = {
+
+					index: datosBusquedas.length + 1,
+
+					nombre: ultimoStringInc(datosBusquedas, 'Busqueda', true),
+
+					datos: data,
+
+					checkedData: radioSelectedVal == undefined ? '-' : radioSelectedVal
+
+				}
+
+
+
+				datosBusquedas.push(nuevosFiltros)
+
+				localStorage.setItem('filtros', JSON.stringify(datosBusquedas));
+
+
+
+				refrescarBusquedas();
+
+
+
+				$('#optsFiltrosGuardados').val(nuevosFiltros.index).change();
+
+			});
+
+
+
+			/**
+
+			 * Listener para editar la busqueda actual.
+
+			 */
+
+			$('#editarBusqueda').on('click', function() {
+
+				Swal.fire({
+
+					title: "Nuevo titulo para busqueda",
+
+					text: 'Introduzca un nuevo titulo para identificar esta busqueda',
+
+					input: 'text',
+
+					showCancelButton: true,
+
+				}).then((res) => {
+
+					if (res.value){
+
+						const busquedaSeleccionada = parseInt($('#optsFiltrosGuardados').val())-1;
+
+						const datosBusquedaSeleccionada = datosBusquedas[busquedaSeleccionada];
+
+
+
+						updatedData = [];
+
+
+
+						for (const [i, busqueda] of datosBusquedas.entries()){
+
+							if (i == busquedaSeleccionada)
+
+								busqueda.nombre = ultimoStringInc(datosBusquedas, res.value)
+
+							updatedData.push(busqueda);
+
+						}
+
+
+
+						localStorage.setItem('filtros', JSON.stringify(updatedData));
+
+						refrescarBusquedas();
+
+						$('#optsFiltrosGuardados').val(busquedaSeleccionada+1).change();
+
+					}	
+
+				})
+
+			})
+
+
+
+			/**
+
+			 * Listener para agregar la busqueda actual.
+
+			 */
+
+			$('#deleteFiltro').on('click', function(){
+
+				Swal.fire({
+
+					icon: 'question',
+
+					title: "¿Está seguro?",
+
+					text: '¿Seguro que desea eliminar la busqueda seleccionada?',
+
+					showCancelButton: true,
+
+				}).then((res) => {
+
+					if (res.isConfirmed){
+
+						const busquedaSeleccionada = parseInt($('#optsFiltrosGuardados').val())-1;
+
+						const datosBusquedaSeleccionada = datosBusquedas[busquedaSeleccionada];
+
+
+
+						updatedData = [];
+
+
+
+						for (const [i, busqueda] of datosBusquedas.entries()){
+
+							if (i == busquedaSeleccionada)
+
+								continue
+
+							if (busqueda.index > busquedaSeleccionada) // Actualizando indexs
+
+								busqueda.index = busqueda.index - 1;
+
+							updatedData.push(busqueda);
+
+						}
+
+
+
+						localStorage.setItem('filtros', JSON.stringify(updatedData));
+
+						refrescarBusquedas();
+
+						$('#optsFiltrosGuardados').val("-").change();
+
+					}
+
+				})
+
+			})
+
+
+
+			/**
+
+			 * Listener para borrar todas las busquedas.
+
+			 */
+
+			$('#deleteAllFiltros').on('click', function(){
+
+				Swal.fire({
+
+					icon: 'question',
+
+					title: "¿Está seguro?",
+
+					text: '¿Seguro que desea eliminar todas las busquedas?',
+
+					showCancelButton: true,
+
+				}).then((res) => {
+
+					if (res.isConfirmed){
+
+						localStorage.removeItem('filtros');
+
+						refrescarBusquedas();
+
+						limpiarFiltrosSelects();
+
+					}
+
+				})
+
+			});
+
+
+
+			/**
+
+			 * Listener para seleccionar una busqueda en especifico.
+
+			 */
+
+			$('#optsFiltrosGuardados').on('change', function(){
+
+				let i = parseInt(this.value)-1;
+
+				let allSelectsData = datosBusquedas[i];
+
+
+
+				if (allSelectsData != undefined){
+
+					for (let x = 0; x < allSelectsData.datos.length; x++)
+
+						$($('form#searchForm select:not(#optsFiltrosGuardados)')[x]).val(allSelectsData.datos[x]).change();
+
+
+
+					let radios = $('.radioTipo');
+
+					for (let radio of $(radios))
+
+						if ($(radio).val() == allSelectsData.checkedData)
+
+							$(radio).prop("checked", true);
+
+				} else
+
+					limpiarFiltrosSelects()
+
+			});
+
+		});
+
+	</script>
+
+	
+
+	<section class="wrapper bg-light">
+
+      <div class="container py-14 py-md-16">
+
+        <div class="row align-items-center mb-10 position-relative zindex-1">
+
+          <div class="col-md-8 col-lg-9 col-xl-8 col-xxl-7 pe-xl-20">
+
+            <h2 class="display-6">Todas las Publicaciones</h2><h2>
+
+            
+
+            <!-- /nav -->
+
+          </h2></div>
+
+          <!--/column -->
+
+        </div>
+
+        <!--/.row -->
+
+        <div class="grid grid-view projects-masonry shop mb-13">
+
+          <div class="row gx-md-8 gy-10 gy-md-13 isotope" id="allCarsCont" style="height: 100% !important;">
+
+			<script src="../assets/js/app/fixFooterBug.js"></script>
+
+            <script>
+
+              $.ajax({
+
+                url: "../parts/car.php?limitar=-1",
+
+                method: 'GET',
+
+              }).done((data) => {
+
+                $('#allCarsCont').append(data)
+
+                fixByContainer('#allCarsCont');
+
+              })
+
+            </script>
+
+            <!-- /.item -->
+
+            
+
+          <!-- /.row -->
+
+            <div class="project col-12 col-md-6 col-xl-4" style="height:500px;">
+    <figure class="rounded mb-6">
+        <img style="object-fit: cover; width: 100%;" src="/assets/img/publicacion/107/6f68b7ad-dacd-474a-ac4e-a6035ba5e911.jpeg" srcset="/assets/img/publicacion/107/6f68b7ad-dacd-474a-ac4e-a6035ba5e911.jpeg 2x" alt="">
+        <!-- <a style="opacity: 1!important; right: 5px;" class="item-like" href="javascript:void(0);" data-bs-toggle="white-tooltip" title="Añadir a favoritos">
+            <i class="uil uil-heart"></i>
+        </a>
+        <a style="opacity: 1!important; right: 5px;" class="item-view" href="javascript:void(0);" data-bs-toggle="white-tooltip" title="Vista previa">
+            <i class="uil uil-eye"></i>
+        </a> -->
+        <!-- <a href="/product.php?cpub=88" class="item-cart">
+            <i class="uil uil-car"></i>
+            Ver vehículo
+        </a> -->
+        <span class="avatar bg-blue text-white w-10 h-10 position-absolute text-uppercase fs-13" style="top: 1rem; left: 1rem; text-transform:none!important;">
+            <span>
+                Venta            </span>
+        </span>
+    </figure>
+    <div class="post-header">
+        <div class="d-flex flex-row align-items-center justify-content-between mb-2">
+            <div class="post-category text-ash mb-0">
+                Jeepeta            </div>
+            <span class="ratings five"></span>
+        </div>
+        <h2 class="post-title h3 fs-22">
+            <a href="/product.php?cpub=88" class="link-dark" style="overflow: hidden;
+                display: -webkit-box;
+                -webkit-line-clamp: 2;
+                line-clamp: 2;
+                -webkit-box-orient: vertical;">
+                Nissan Np300 Pick Up 2016            </a>
+        </h2>
+        <p class="price">
+            <span class="amount">
+                US$ $
+                29,500                            </span>
+        </p>
+    </div>
+    <!-- /.post-header -->
+</div>
+
+    <div class="project col-12 col-md-6 col-xl-4" style="height:500px;">
+    <figure class="rounded mb-6">
+        <img style="object-fit: cover; width: 100%;" src="/assets/img/publicacion/103/IMG_7218.jpeg" srcset="/assets/img/publicacion/103/IMG_7218.jpeg 2x" alt="">
+        <!-- <a style="opacity: 1!important; right: 5px;" class="item-like" href="javascript:void(0);" data-bs-toggle="white-tooltip" title="Añadir a favoritos">
+            <i class="uil uil-heart"></i>
+        </a>
+        <a style="opacity: 1!important; right: 5px;" class="item-view" href="javascript:void(0);" data-bs-toggle="white-tooltip" title="Vista previa">
+            <i class="uil uil-eye"></i>
+        </a> -->
+        <!-- <a href="/product.php?cpub=85" class="item-cart">
+            <i class="uil uil-car"></i>
+            Ver vehículo
+        </a> -->
+        <span class="avatar bg-blue text-white w-10 h-10 position-absolute text-uppercase fs-13" style="top: 1rem; left: 1rem; text-transform:none!important;">
+            <span>
+                Venta            </span>
+        </span>
+    </figure>
+    <div class="post-header">
+        <div class="d-flex flex-row align-items-center justify-content-between mb-2">
+            <div class="post-category text-ash mb-0">
+                Coupe            </div>
+            <span class="ratings five"></span>
+        </div>
+        <h2 class="post-title h3 fs-22">
+            <a href="/product.php?cpub=85" class="link-dark" style="overflow: hidden;
+                display: -webkit-box;
+                -webkit-line-clamp: 2;
+                line-clamp: 2;
+                -webkit-box-orient: vertical;">
+                Chevrolet Camaro 2016            </a>
+        </h2>
+        <p class="price">
+            <span class="amount">
+                US$ $
+                21,500                            </span>
+        </p>
+    </div>
+    <!-- /.post-header -->
+</div>
+
+    <div class="project col-12 col-md-6 col-xl-4" style="height:500px;">
+    <figure class="rounded mb-6">
+        <img style="object-fit: cover; width: 100%;" src="/assets/img/publicacion/101/WhatsApp%20Image%202025-01-05%20at%201.19.01%20PM%20(1).jpeg" srcset="/assets/img/publicacion/101/WhatsApp%20Image%202025-01-05%20at%201.19.01%20PM%20(1).jpeg 2x" alt="">
+        <!-- <a style="opacity: 1!important; right: 5px;" class="item-like" href="javascript:void(0);" data-bs-toggle="white-tooltip" title="Añadir a favoritos">
+            <i class="uil uil-heart"></i>
+        </a>
+        <a style="opacity: 1!important; right: 5px;" class="item-view" href="javascript:void(0);" data-bs-toggle="white-tooltip" title="Vista previa">
+            <i class="uil uil-eye"></i>
+        </a> -->
+        <!-- <a href="/product.php?cpub=84" class="item-cart">
+            <i class="uil uil-car"></i>
+            Ver vehículo
+        </a> -->
+        <span class="avatar bg-blue text-white w-10 h-10 position-absolute text-uppercase fs-13" style="top: 1rem; left: 1rem; text-transform:none!important;">
+            <span>
+                Venta            </span>
+        </span>
+    </figure>
+    <div class="post-header">
+        <div class="d-flex flex-row align-items-center justify-content-between mb-2">
+            <div class="post-category text-ash mb-0">
+                Sedan            </div>
+            <span class="ratings five"></span>
+        </div>
+        <h2 class="post-title h3 fs-22">
+            <a href="/product.php?cpub=84" class="link-dark" style="overflow: hidden;
+                display: -webkit-box;
+                -webkit-line-clamp: 2;
+                line-clamp: 2;
+                -webkit-box-orient: vertical;">
+                Kia K5 2011            </a>
+        </h2>
+        <p class="price">
+            <span class="amount">
+                RD$ $
+                410,000                            </span>
+        </p>
+    </div>
+    <!-- /.post-header -->
+</div>
+
+    <div class="project col-12 col-md-6 col-xl-4" style="height:500px;">
+    <figure class="rounded mb-6">
+        <img style="object-fit: cover; width: 100%;" src="/assets/img/publicacion/100/Imagen%20de%20WhatsApp%202025-01-03%20a%20las%2021.30.38_606f006a.jpg" srcset="/assets/img/publicacion/100/Imagen%20de%20WhatsApp%202025-01-03%20a%20las%2021.30.38_606f006a.jpg 2x" alt="">
+        <!-- <a style="opacity: 1!important; right: 5px;" class="item-like" href="javascript:void(0);" data-bs-toggle="white-tooltip" title="Añadir a favoritos">
+            <i class="uil uil-heart"></i>
+        </a>
+        <a style="opacity: 1!important; right: 5px;" class="item-view" href="javascript:void(0);" data-bs-toggle="white-tooltip" title="Vista previa">
+            <i class="uil uil-eye"></i>
+        </a> -->
+        <!-- <a href="/product.php?cpub=82" class="item-cart">
+            <i class="uil uil-car"></i>
+            Ver vehículo
+        </a> -->
+        <span class="avatar bg-blue text-white w-10 h-10 position-absolute text-uppercase fs-13" style="top: 1rem; left: 1rem; text-transform:none!important;">
+            <span>
+                Venta            </span>
+        </span>
+    </figure>
+    <div class="post-header">
+        <div class="d-flex flex-row align-items-center justify-content-between mb-2">
+            <div class="post-category text-ash mb-0">
+                Jeepeta            </div>
+            <span class="ratings five"></span>
+        </div>
+        <h2 class="post-title h3 fs-22">
+            <a href="/product.php?cpub=82" class="link-dark" style="overflow: hidden;
+                display: -webkit-box;
+                -webkit-line-clamp: 2;
+                line-clamp: 2;
+                -webkit-box-orient: vertical;">
+                Mazda Cx7 2007            </a>
+        </h2>
+        <p class="price">
+            <span class="amount">
+                RD$ $
+                370,000                            </span>
+        </p>
+    </div>
+    <!-- /.post-header -->
+</div>
+
+    <div class="project col-12 col-md-6 col-xl-4" style="height:500px;">
+    <figure class="rounded mb-6">
+        <img style="object-fit: cover; width: 100%;" src="/assets/img/publicacion/99/IMG-20250102-WA0048.jpg" srcset="/assets/img/publicacion/99/IMG-20250102-WA0048.jpg 2x" alt="">
+        <!-- <a style="opacity: 1!important; right: 5px;" class="item-like" href="javascript:void(0);" data-bs-toggle="white-tooltip" title="Añadir a favoritos">
+            <i class="uil uil-heart"></i>
+        </a>
+        <a style="opacity: 1!important; right: 5px;" class="item-view" href="javascript:void(0);" data-bs-toggle="white-tooltip" title="Vista previa">
+            <i class="uil uil-eye"></i>
+        </a> -->
+        <!-- <a href="/product.php?cpub=81" class="item-cart">
+            <i class="uil uil-car"></i>
+            Ver vehículo
+        </a> -->
+        <span class="avatar bg-blue text-white w-10 h-10 position-absolute text-uppercase fs-13" style="top: 1rem; left: 1rem; text-transform:none!important;">
+            <span>
+                Venta            </span>
+        </span>
+    </figure>
+    <div class="post-header">
+        <div class="d-flex flex-row align-items-center justify-content-between mb-2">
+            <div class="post-category text-ash mb-0">
+                Coupe            </div>
+            <span class="ratings five"></span>
+        </div>
+        <h2 class="post-title h3 fs-22">
+            <a href="/product.php?cpub=81" class="link-dark" style="overflow: hidden;
+                display: -webkit-box;
+                -webkit-line-clamp: 2;
+                line-clamp: 2;
+                -webkit-box-orient: vertical;">
+                Honda Civic 2004            </a>
+        </h2>
+        <p class="price">
+            <span class="amount">
+                RD$ $
+                210,000                            </span>
+        </p>
+    </div>
+    <!-- /.post-header -->
+</div>
+
+    <div class="project col-12 col-md-6 col-xl-4" style="height:500px;">
+    <figure class="rounded mb-6">
+        <img style="object-fit: cover; width: 100%;" src="/assets/img/publicacion/93/1.jpg" srcset="/assets/img/publicacion/93/1.jpg 2x" alt="">
+        <!-- <a style="opacity: 1!important; right: 5px;" class="item-like" href="javascript:void(0);" data-bs-toggle="white-tooltip" title="Añadir a favoritos">
+            <i class="uil uil-heart"></i>
+        </a>
+        <a style="opacity: 1!important; right: 5px;" class="item-view" href="javascript:void(0);" data-bs-toggle="white-tooltip" title="Vista previa">
+            <i class="uil uil-eye"></i>
+        </a> -->
+        <!-- <a href="/product.php?cpub=80" class="item-cart">
+            <i class="uil uil-car"></i>
+            Ver vehículo
+        </a> -->
+        <span class="avatar bg-blue text-white w-10 h-10 position-absolute text-uppercase fs-13" style="top: 1rem; left: 1rem; text-transform:none!important;">
+            <span>
+                Venta            </span>
+        </span>
+    </figure>
+    <div class="post-header">
+        <div class="d-flex flex-row align-items-center justify-content-between mb-2">
+            <div class="post-category text-ash mb-0">
+                Sedan            </div>
+            <span class="ratings five"></span>
+        </div>
+        <h2 class="post-title h3 fs-22">
+            <a href="/product.php?cpub=80" class="link-dark" style="overflow: hidden;
+                display: -webkit-box;
+                -webkit-line-clamp: 2;
+                line-clamp: 2;
+                -webkit-box-orient: vertical;">
+                Peugeot 301 2014 MECANICO            </a>
+        </h2>
+        <p class="price">
+            <span class="amount">
+                RD$ $
+                495,000                            </span>
+        </p>
+    </div>
+    <!-- /.post-header -->
+</div>
+
+    <div class="project col-12 col-md-6 col-xl-4" style="height:500px;">
+    <figure class="rounded mb-6">
+        <img style="object-fit: cover; width: 100%;" src="/assets/img/publicacion/93/1.jpg" srcset="/assets/img/publicacion/93/1.jpg 2x" alt="">
+        <!-- <a style="opacity: 1!important; right: 5px;" class="item-like" href="javascript:void(0);" data-bs-toggle="white-tooltip" title="Añadir a favoritos">
+            <i class="uil uil-heart"></i>
+        </a>
+        <a style="opacity: 1!important; right: 5px;" class="item-view" href="javascript:void(0);" data-bs-toggle="white-tooltip" title="Vista previa">
+            <i class="uil uil-eye"></i>
+        </a> -->
+        <!-- <a href="/product.php?cpub=79" class="item-cart">
+            <i class="uil uil-car"></i>
+            Ver vehículo
+        </a> -->
+        <span class="avatar bg-blue text-white w-10 h-10 position-absolute text-uppercase fs-13" style="top: 1rem; left: 1rem; text-transform:none!important;">
+            <span>
+                Venta            </span>
+        </span>
+    </figure>
+    <div class="post-header">
+        <div class="d-flex flex-row align-items-center justify-content-between mb-2">
+            <div class="post-category text-ash mb-0">
+                Sedan            </div>
+            <span class="ratings five"></span>
+        </div>
+        <h2 class="post-title h3 fs-22">
+            <a href="/product.php?cpub=79" class="link-dark" style="overflow: hidden;
+                display: -webkit-box;
+                -webkit-line-clamp: 2;
+                line-clamp: 2;
+                -webkit-box-orient: vertical;">
+                Peugeot 301 2014 MECANICO            </a>
+        </h2>
+        <p class="price">
+            <span class="amount">
+                US$ $
+                8,100                            </span>
+        </p>
+    </div>
+    <!-- /.post-header -->
+</div>
+
+</div>
+
+        <!-- /.grid -->
+
+       <!-- <nav class="d-flex justify-content-center" aria-label="pagination">
+
+          <ul class="pagination">
+
+            <li class="page-item disabled">
+
+              <a class="page-link" href="#" aria-label="Previous">
+
+                <span aria-hidden="true"><i class="uil uil-arrow-left"></i></span>
+
+              </a>
+
+            </li>
+
+            <li class="page-item active"><a class="page-link" href="#">1</a></li>
+
+            <li class="page-item"><a class="page-link" href="#">2</a></li>
+
+            <li class="page-item"><a class="page-link" href="#">3</a></li>
+
+            <li class="page-item">
+
+              <a class="page-link" href="#" aria-label="Next">
+
+                <span aria-hidden="true"><i class="uil uil-arrow-right"></i></span>
+
+              </a>
+
+            </li>
+
+          </ul> -->
+
+          <!-- /.pagination -->
+
+        <!-- </nav>-->
+
+        <!-- /nav -->
+
+      </div>
+
+      <!-- /.container -->
+
+    </div></section>
+
+  </div>
+
+
+
+ <!-- / inicia el código para las marcas populares -->
+<!--
+<div class="mt-8 max-w-6xl mx-auto">
+
+    <div class="space-gray-separator"></div>
+
+    <div class="brands-card bg-white rounded-lg shadow-md p-6">
+
+        <div class="flex justify-between items-center mb-2">
+
+            <h2 class="text-left text-2xl font-bold mt-10 mb-3 text-[#1D477A] font-montserrat">Marcas Populares</h2>
+
+        </div>
+
+        <div class="brands-container overflow-x-auto"> <!- Scroll horizontal -->
+
+            <!--<div class="flex space-x-4 brands-wrapper">  Elementos en fila -->
+
+               <!-- <a href="/search/honda" target="_blank" class="brand">
+
+                    <img class="brand-logo" alt="Honda icon brand" src="\assets\img\Honda-Logotipo.png">
+
+                    <p class="brand-name">Honda</p>
+
+                </a>
+
+                <a href="/search/toyota" target="_blank" class="brand">
+
+                    <img class="brand-logo" alt="Toyota icon brand" src="\assets\img\Toyota-Logotipo.png">
+
+                    <p class="brand-name">Toyota</p>
+
+                </a>
+
+                <a href="/search/hyundai" target="_blank" class="brand">
+
+                    <img class="brand-logo" alt="Hyundai icon brand" src="\assets\img\hyundai-logotipo.png">
+
+                    <p class="brand-name">Hyundai</p>
+
+                </a>
+
+                <a href="/search/nissan" target="_blank" class="brand">
+
+                    <img class="brand-logo" alt="Nissan icon brand" src="\assets\img\Nissan-Logotipo.png">
+
+                    <p class="brand-name">Nissan</p>
+
+                </a>
+
+                <a href="/search/kia" target="_blank" class="brand">
+
+                    <img class="brand-logo" alt="Kia icon brand" src="\assets\img\Kia-Logotipo.png">
+
+                    <p class="brand-name">Kia</p>
+
+                </a>
+
+                <a href="/search/ford" target="_blank" class="brand">
+
+                    <img class="brand-logo" alt="Ford icon brand" src="\assets\img\Ford-Logotipo.png">
+
+                    <p class="brand-name">Ford</p>
+
+                </a>
+
+                <a href="/search/chevrolet" target="_blank" class="brand">
+
+                    <img class="brand-logo" alt="Chevrolet icon brand" src="\assets\img\chevrolet-Logotipo.png">
+
+                    <p class="brand-name">Chevrolet</p>
+
+                </a>
+
+                <a href="/search/jeep" target="_blank" class="brand">
+
+                    <img class="brand-logo" alt="Jeep icon brand" src="\assets\img\Jeep-Logotipo.png">
+
+                    <p class="brand-name">Jeep</p>
+
+                </a>
+
+                <a href="/search/mercedes%20benz" target="_blank" class="brand">
+
+                    <img class="brand-logo" alt="Mercedes Benz icon brand" src="\assets\img\Mercedes-Logotipo.png">
+
+                    <p class="brand-name">Mercedes Benz</p>
+
+                </a>
+
+                <a href="/search/lexus" target="_blank" class="brand">
+
+                    <img class="brand-logo" alt="Lexus icon brand" src="\assets\img\Lexus-Logotipo.png">
+
+                    <p class="brand-name">Lexus</p>
+
+                </a>
+
+                <a href="/search/daihatsu" target="_blank" class="brand">
+
+                    <img class="brand-logo" alt="Daihatsu icon brand" src="\assets\img\Daihatsu-Logotipo.png">
+
+                    <p class="brand-name">Daihatsu</p>
+
+                </a>
+
+                <a href="/search/mazda" target="_blank" class="brand">
+
+                    <img class="brand-logo" alt="Mazda icon brand" src="\assets\img\Mazda-Logotipo.png">
+
+                    <p class="brand-name">Mazda</p>
+
+                </a>
+
+                <a href="/search/bmw" target="_blank" class="brand">
+
+                    <img class="brand-logo" alt="BMW icon brand" src="\assets\img\bmw-Logotipo.png">
+
+                    <p class="brand-name">BMW</p>
+
+                </a>
+
+                <a href="/search/suzuki" target="_blank" class="brand">
+
+                    <img class="brand-logo" alt="Suzuki icon brand" src="\assets\img\Suzuki-Logotipo.png">
+
+                    <p class="brand-name">Suzuki</p>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div> -->
+
+<!-- / termina el código para las marcas populares -->
+
+
+
+  <!-- /.content-wrapper -->
+<footer class="bg-blue text-inverse">
+    <div class="container py-13 py-md-15">
+      <div class="row gy-6 gy-lg-0">
+        <div class="col-md-4 col-lg-3">
+          <div class="widget">
+            <a href="https://www.muchoauto.com.do/">
+              <img style="max-width:100%;" class="mb-4" src="https://www.muchoauto.com.do/assets/img/Logo-Negativo.png" srcset="https://www.muchoauto.com.do/assets/img/Logo-Negativo.png 2x" alt="">
+            </a>
+            <p class="mb-4">© 2025 Muchoauto. <br class="d-none d-lg-block">Reservados todos los derechos.</p>
+             <nav class="nav social">
+          <a href="https://twitter.com/muchoauto" class="btn btn-circle btn-sm btn-twitter">
+            <i class="uil uil-twitter"></i>
+          </a>
+          <a href="https://www.facebook.com/muchoautoRD/" class="btn btn-circle btn-sm btn-facebook">
+            <i class="uil uil-facebook-f"></i>
+          </a>
+          <a href="https://www.instagram.com/muchoauto.com.do" class="btn btn-circle btn-sm btn-instagram">
+            <i class="uil uil-instagram"></i>
+          </a>
+        <a href="https://www.youtube.com/channel/UCoxXIeYGBW6wdQE6T1SZu0Q/featured" class="btn btn-circle btn-sm btn-youtube">
+            <i class="uil uil-youtube"></i>
+          </a>
+        </nav>
+            <!-- /.social -->
+          </div>
+          <!-- /.widget -->
+        </div>
+           <!-- /column -->
+        <div class="col-md-4 col-lg-3">
+          <div class="widget">
+            <h4 class="widget-title text-white mb-3">Síguenos</h4>
+            <ul class="list-unstyled  mb-0">
+              <li><a href="https://www.facebook.com/muchoautoRD/">Facebook</a></li>
+              <li><a href="https://www.instagram.com/muchoauto.com.do">Instagram</a></li>
+              <li><a href="https://twitter.com/muchoauto">Twitter</a></li>
+              <li><a href="https://www.youtube.com/channel/UCoxXIeYGBW6wdQE6T1SZu0Q/featured">Youtube</a></li>
+            </ul>
+          </div>
+          <!-- /.widget -->
+        </div>
+        <!-- /column -->
+        <div class="col-md-4 col-lg-3">
+          <div class="widget">
+            <h4 class="widget-title text-white mb-3">Más sobre nosotros</h4>
+            <ul class="list-unstyled  mb-0">
+              <li><a href="https://www.muchoauto.com.do/terms#copyrights">Contáctos</a></li>
+              <li><a href="https://www.muchoauto.com.do/terms">Términos de Uso</a></li>
+              <li><a href="https://www.muchoauto.com.do/terms#privacy-policy">Política de Privacidad</a></li>
+            </ul>
+          </div>
+          <!-- /.widget -->
+          <!-- /column -->
+        <!--  <div class="col-md-12 col-lg-3">
+          <div class="widget">
+            <h4 class="widget-title text-white mb-3">Centro de Ayuda</h4>
+            <ul class="newsletter-wrapper">
+              <li><a href="#">Solite ayude</a></li>
+              <li><a href="#">WhatsApp Messenger</a></li>
+              <li><a href="#">Facebook Messenger</a></li>
+              <li><a href="#">Preguntas Frecuentes</a></li>
+            </ul>
+          </div>-->
+          <!-- /.widget -->
+        </div>
+        <!-- /column -->
+        <div class="col-md-12 col-lg-3">
+          <div class="widget">
+            <h4 class="widget-title text-white mb-3">Centro de Ayuda</h4>
+           <ul class="list-unstyled  mb-0">
+              <li><a href="https://wa.me/18099321221">WhatsApp Messenger</a></li>
+              <li><a href="https://m.me/muchoautoRD/">Facebook Messenger</a></li>
+              <li><a href="https://www.muchoauto.com.do/faq">Preguntas Frecuentes</a></li>
+            </ul>
+                    </div>
+                    <div id="mce-responses2" class="clear">
+                      <div class="response" id="mce-error-response2" style="display:none"></div>
+                      <div class="response" id="mce-success-response2" style="display:none"></div>
+                    </div> <!-- real people should not fill this in and expect good things - do not remove this or risk form bot signups-->
+                    <div style="position: absolute; left: -5000px;" aria-hidden="true"><input type="text" name="b_ddc180777a163e0f9f66ee014_4b1bcfa0bc" tabindex="-1" value=""></div>
+                    <div class="clear"></div>
+                  </div>
+                
+              </div>
+              <!--End mc_embed_signup-->
+            </div>
+            <!-- /.newsletter-wrapper -->
+          
+          <!-- /.widget -->
+        
+        <!-- /column -->
+      
+      <!--/.row -->
+    
+    <!-- /.container -->
+  </footer>
+  <div class="progress-wrap">
+
+    <svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+
+      <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" style="transition: stroke-dashoffset 10ms linear; stroke-dasharray: 307.919, 307.919; stroke-dashoffset: 307.919;"></path>
+
+    </svg>
+
+  </div>
+
+
+
+  <script src="https://code.jquery.com/jquery-3.2.1.js"></script><ins class="adsbygoogle adsbygoogle-noablate" data-adsbygoogle-status="done" style="display: none !important;" data-ad-status="unfilled"><div id="aswift_0_host" style="border: none; height: 0px; width: 0px; margin: 0px; padding: 0px; position: relative; visibility: visible; background-color: transparent; display: inline-block;"><iframe id="aswift_0" name="aswift_0" browsingtopics="true" style="left:0;position:absolute;top:0;border:0;width:undefinedpx;height:undefinedpx;min-height:auto;max-height:none;min-width:auto;max-width:none;" sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation" frameborder="0" marginwidth="0" marginheight="0" vspace="0" hspace="0" allowtransparency="true" scrolling="no" allow="attribution-reporting; run-ad-auction" src="https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-1778250890165048&amp;output=html&amp;adk=1812271804&amp;adf=3025194257&amp;abgtt=6&amp;lmt=1754655240&amp;plat=1%3A16777216%2C2%3A16777216%2C3%3A65536%2C4%3A65536%2C9%3A32776%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1048576%2C32%3A32%2C41%3A32%2C42%3A32&amp;format=0x0&amp;url=https%3A%2F%2Fwww.muchoauto.com.do%2Findex.php&amp;pra=5&amp;wgl=1&amp;aihb=0&amp;aiudt=1&amp;asro=0&amp;aifxl=29_18~30_19&amp;aiapm=0.1542&amp;aiapmd=0.1542&amp;aiapmi=0.16&amp;aiapmid=0.16&amp;aiact=0.5423&amp;aiactd=0.5423&amp;aicct=0.7&amp;aicctd=0.5799&amp;ailct=0.5849&amp;ailctd=0.65&amp;aimart=4&amp;aimartd=4&amp;uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTM5LjAuNzI1OC42NiIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q7QT1CcmFuZCIsIjk5LjAuMC4wIl0sWyJHb29nbGUgQ2hyb21lIiwiMTM5LjAuNzI1OC42NiJdLFsiQ2hyb21pdW0iLCIxMzkuMC43MjU4LjY2Il1dLDBd&amp;dt=1754655239995&amp;bpp=2&amp;bdt=151&amp;idt=203&amp;shv=r20250805&amp;mjsv=m202508050101&amp;ptt=9&amp;saldr=aa&amp;abxe=1&amp;cookie_enabled=1&amp;eoidce=1&amp;nras=1&amp;correlator=8724101879045&amp;frm=20&amp;pv=2&amp;u_tz=-240&amp;u_his=3&amp;u_h=864&amp;u_w=1536&amp;u_ah=816&amp;u_aw=1536&amp;u_cd=24&amp;u_sd=1.25&amp;dmc=8&amp;adx=-12245933&amp;ady=-12245933&amp;biw=1021&amp;bih=651&amp;scr_x=0&amp;scr_y=0&amp;eid=95362655%2C95366795%2C95368229%2C42533294%2C95344789%2C95359265&amp;oid=2&amp;pvsid=2232460966228630&amp;tmod=1074825790&amp;uas=0&amp;nvt=1&amp;fsapi=1&amp;ref=https%3A%2F%2Fwww.muchoauto.com.do%2Fsignin.php&amp;fc=1920&amp;brdim=9%2C9%2C9%2C9%2C1536%2C0%2C1051%2C798%2C1036%2C651&amp;vis=1&amp;rsz=%7C%7Cs%7C&amp;abl=NS&amp;fu=32768&amp;bc=31&amp;bz=1.01&amp;td=1&amp;tdf=2&amp;psd=W251bGwsbnVsbCxudWxsLDNd&amp;nt=1&amp;ifi=1&amp;uci=a!1&amp;fsb=1&amp;dtd=223" data-google-container-id="a!1" tabindex="0" title="Advertisement" aria-label="Advertisement" data-load-complete="true"></iframe></div></ins>
+
+
+
+  <script src="./assets/js/plugins.js"></script>
+
+  <script src="./assets/js/theme.js"></script>
+
+  <script language="javascript">
+
+		$(document).ready(function(){
+
+			$("#seleccion").on('change', function () {
+
+				$("#seleccion option:selected").each(function () {
+
+					var Codigo_Marca = $(this).val();
+
+					$.post("Subcategoria.php?ccm=" + Codigo_Marca, { Codigo_Marca: Codigo_Marca }, function(data) {
+
+						$("#subcategory").html(data);
+
+
+
+					});		
+
+				});
+
+		   });
+
+		});
+
+		</script>
+
+
+
+
+
+<iframe src="https://www.google.com/recaptcha/api2/aframe" width="0" height="0" style="display: none;"></iframe></body><iframe id="google_esf" name="google_esf" src="https://googleads.g.doubleclick.net/pagead/html/r20250805/r20190131/zrt_lookup_fy2021.html" style="display: none;"></iframe></html>
